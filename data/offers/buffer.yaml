@@ -1,0 +1,25 @@
+company: Buffer
+website: https://buffer.com
+categories:
+- communication
+offers:
+- product: Buffer nonprofit discount for open source projects
+  offer_url: https://buffer.com/nonprofits
+  verify_anchor:
+  - Do open source projects qualify for the nonprofit discount?
+  - Open source projects with 1,000+ stars on GitHub qualify
+  what_you_get: >-
+    Open source projects with 1,000 or more GitHub stars get Buffer's nonprofit
+    discount: 50% off its paid social media scheduling plans. The page states no
+    duration.
+  eligibility:
+    applies_to: project
+    notes: >-
+      The project needs 1,000+ stars on GitHub. No license or commercial-use rule
+      is stated.
+  how_to_apply: Email hello@buffer.com with a link to the project's GitHub page.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: buffer.com/nonprofits live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

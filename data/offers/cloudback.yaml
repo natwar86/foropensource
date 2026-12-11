@@ -1,0 +1,35 @@
+company: Cloudback
+website: https://cloudback.it
+categories:
+- storage
+offers:
+- product: Free GitHub backups for open source projects
+  offer_url: https://cloudback.it/open-source
+  verify_anchor:
+  - Free GitHub backups for open-source projects
+  - Commercial or enterprise-focused repositories
+  what_you_get: >-
+    Free automated daily backups of approved public GitHub repositories: code, issues,
+    pull requests, comments and wikis, with the same encryption and storage options
+    as paid plans. In return, the project shows the Cloudback badge in its README
+    or a cloudback.it link on its website. The page states no time limit.
+  eligibility:
+    osi_license_required: true
+    public_repo_required: true
+    active_development_required: true
+    non_commercial_only: true
+    applies_to: maintainer
+    notes: >-
+      Public GitHub repository under an OSI-approved license, mainly non-commercial,
+      with active development. Commercial or enterprise-focused repositories do
+      not qualify.
+  how_to_apply: >-
+    Send the repository link to support@cloudback.it or through support chat, with
+    where the badge will go and which GitHub account you will install on. Approval
+    takes 1-2 business days; then install the Cloudback GitHub app and add the badge
+    or link.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: cloudback.it/open-source live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

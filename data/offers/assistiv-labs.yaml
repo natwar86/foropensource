@@ -1,0 +1,25 @@
+company: Assistiv Labs
+website: https://assistivlabs.com
+categories:
+- testing
+offers:
+- product: Assistiv Labs free for open source
+  offer_url: https://assistivlabs.com/pricing
+  verify_anchor:
+  - Free for Open Source
+  - Open source projects help lay the foundation for an accessible web
+  what_you_get: >-
+    Free access to Assistiv Labs, which runs real assistive technologies such as
+    screen readers in the browser for accessibility testing. The pricing page states
+    the offer but no tier, limits or duration; terms are agreed by email.
+  eligibility:
+    applies_to: project
+    notes: The page states no license, public-repo or commercial-use rules.
+  how_to_apply: >-
+    Email contact@assistivlabs.com (the Contact us link in the Free for Open Source
+    block on the pricing page).
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: assistivlabs.com/pricing live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

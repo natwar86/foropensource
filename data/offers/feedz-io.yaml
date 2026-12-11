@@ -1,0 +1,26 @@
+company: Feedz.io
+website: https://feedz.io
+categories:
+- hosting
+offers:
+- product: Feedz.io Starter plan free for open source
+  offer_url: https://feedz.io/pricing
+  verify_anchor:
+  - Projects with an OSI-approved licence get the Starter plan free
+  what_you_get: >-
+    The Starter plan (normally $9 a month) free for open source projects: hosted
+    NuGet, npm and other package feeds with 5 GB storage, 10 GB a month of download
+    transfer, unlimited users and unlimited repositories. No end date is stated.
+  eligibility:
+    osi_license_required: true
+    public_repo_required: true
+    applies_to: project
+    notes: >-
+      Source code must be public. The project may use only public feeds and cannot
+      disable the package index page.
+  how_to_apply: Sign up, then choose the Open Source plan.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: feedz.io/pricing live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).

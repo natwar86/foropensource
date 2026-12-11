@@ -1,0 +1,27 @@
+company: Nodion
+website: https://nodion.com
+categories:
+- hosting
+- cdn
+offers:
+- product: Nodion free hosting for open source projects
+  offer_url: https://nodion.com/en/partners/
+  verify_anchor:
+  - we support open source projects with free hosting
+  what_you_get: >-
+    Free hosting for open source projects' websites and demo applications, with
+    free CDN bandwidth. A project that runs its own SaaS version on Nodion gets
+    50% off everything Nodion offers. Nodion asks for a "Hosted on Nodion" link
+    in return. The page states no resource limits or duration and calls the program
+    fairly new.
+  eligibility:
+    applies_to: project
+    notes: >-
+      The partner section asks for a self-hosted option with up-to-date public Docker
+      images. No license rule is stated.
+  how_to_apply: Email partners@nodion.com.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: nodion.com/en/partners live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

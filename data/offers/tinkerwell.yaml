@@ -1,0 +1,34 @@
+company: Tinkerwell (Beyond Code)
+website: https://tinkerwell.app
+categories:
+- ide-tools
+offers:
+- product: Free Tinkerwell licenses for open source core contributors
+  offer_url: https://tinkerwell.app/open-source
+  verify_anchor:
+  - providing core contributors with a free license to use our software
+  - Licenses are valid for one year and can be renewed
+  what_you_get: >-
+    A free Tinkerwell license (a PHP code runner) for project leads and core committers
+    of non-commercial open source projects. The license lasts one year and can be
+    renewed while the project still qualifies. It may be used only to develop non-commercial
+    open source projects and may not be shared.
+  eligibility:
+    osi_license_required: true
+    active_development_required: true
+    non_commercial_only: true
+    applies_to: maintainer
+    notes: >-
+      The project must meet the Open Source Definition and show regular commits
+      in the past 3 months. It must not sell commercial versions or services, must
+      not be founded by a company, and must not pay its core developers. Only project
+      leads and core committers qualify.
+  how_to_apply: >-
+    Email support@beyondco.de with a link to the project, a short description, and
+    your role in it.
+  renewal: Annual renewal while the project still qualifies
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: tinkerwell.app/open-source live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

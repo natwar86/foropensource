@@ -1,0 +1,25 @@
+company: RollingVersions
+website: https://rollingversions.com
+categories:
+- ci-cd
+offers:
+- product: RollingVersions free for open source
+  offer_url: https://rollingversions.com/pricing
+  verify_anchor:
+  - will always be free for open source
+  - Claim your unlimited licenses.
+  what_you_get: >-
+    RollingVersions (automated semantic versioning, changelogs and release tracking)
+    free for open source projects of any size, with unlimited licenses. The page
+    states no time limit.
+  eligibility:
+    applies_to: project
+    notes: The page states no license, public-repo or commercial-use rule.
+  how_to_apply: >-
+    Click "Get Open Source Unlimited" on the pricing page, which opens an email
+    to founders@rollingversions.com; send the project URL.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: rollingversions.com/pricing live 2026-12-11; offer read from the vendor's
+    page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

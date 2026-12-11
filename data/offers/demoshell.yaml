@@ -1,0 +1,28 @@
+company: Demoshell
+website: https://demoshell.com
+categories:
+- hosting
+offers:
+- product: Demoshell LAUNCH tier free for open source
+  offer_url: https://demoshell.com/
+  verify_anchor:
+  - FREE FOR OPEN SOURCE
+  - Eligible open-source projects must be non-commercial
+  what_you_get: >-
+    Free use of the LAUNCH tier (normally EUR 199 a month) for non-commercial open
+    source projects. Demoshell runs live demos of self-hosted software in the visitor's
+    browser; the tier includes a guided demo, a public demo link, rebuilds on each
+    release, a website embed and analytics, with unlimited sessions under fair use.
+    The page states no duration.
+  eligibility:
+    non_commercial_only: true
+    applies_to: project
+    notes: >-
+      Stated in the pricing section of the homepage. No license or public-repo rule
+      is stated.
+  how_to_apply: Request it through Demoshell support (the link in the pricing footnote).
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: demoshell.com live 2026-12-11; offer read from the vendor's page. Found
+    via README sponsor mining run-2026-09-07-20k (PR #28).

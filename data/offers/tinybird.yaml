@@ -1,0 +1,28 @@
+company: Tinybird
+website: https://www.tinybird.co
+categories:
+- database
+- analytics
+offers:
+- product: Tinybird Open Source Program
+  offer_url: https://www.tinybird.co/open-source-program
+  verify_anchor:
+  - Join the Tinybird Open Source Program
+  - plan credits, marketing and engineering support, and free swag
+  what_you_get: >-
+    An application-based program for open source projects built on Tinybird (managed
+    ClickHouse). Accepted projects get plan credits, marketing and engineering support,
+    and swag. The page states no credit amount or duration.
+  eligibility:
+    applies_to: project
+    notes: >-
+      The application asks for a repository link. No license or public-repo rule
+      is stated.
+  how_to_apply: >-
+    Fill in the form on the program page: name, email, company, repository link
+    and what you are building.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: www.tinybird.co/open-source-program live 2026-12-11; offer read from
+    the vendor's page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

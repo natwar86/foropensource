@@ -1,0 +1,25 @@
+company: prefix.dev
+website: https://prefix.dev
+categories:
+- hosting
+offers:
+- product: prefix.dev Open Source tier
+  offer_url: https://prefix.dev/pricing
+  verify_anchor:
+  - For open-source projects
+  - Advanced packaging help
+  what_you_get: >-
+    A free Open Source tier for conda package hosting: unlimited bandwidth on a
+    global CDN, unlimited public and private channels, 100 GB storage, unlimited
+    channel members, trusted publishing and packaging help. The generic free tier
+    gives 3 GB and one member. The page states no duration.
+  eligibility:
+    applies_to: project
+    notes: The tier needs approval. The page states no license or commercial-use
+      rules.
+  how_to_apply: Click Contact Us on the Open Source tier on the pricing page.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: prefix.dev/pricing live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).

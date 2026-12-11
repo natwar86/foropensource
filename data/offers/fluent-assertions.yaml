@@ -1,0 +1,27 @@
+company: Fluent Assertions (Xceed)
+website: https://fluentassertions.com
+categories:
+- testing
+offers:
+- product: Fluent Assertions v8+ Community License
+  offer_url: https://fluentassertions.com/
+  verify_anchor:
+  - Versions 8 and beyond are free for open-source projects
+  what_you_get: >-
+    Fluent Assertions (a .NET assertion library) is commercially licensed from version
+    8. The Xceed Community License lets open source and other non-commercial projects
+    use it free. Version 7 stays Apache-licensed.
+  eligibility:
+    non_commercial_only: true
+    applies_to: project
+    notes: >-
+      Use must be for developing or testing open source or other non-commercial
+      software. Commercial use needs a paid license.
+  how_to_apply: >-
+    Nothing to apply for: use the package under the Community License in the project's
+    GitHub LICENSE file.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: fluentassertions.com live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).

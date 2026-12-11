@@ -20,3 +20,25 @@ offers:
     status: active
     last_verified: "2026-12-07"
     verification_source: "manual: commitment-to-open-source page live, states SonarQube Cloud is free for analyzing open source projects"
+  - product: Gitar AI code review
+    offer_url: https://www.sonarsource.com/plans-and-pricing/gitar/
+    verify_anchor:
+    - Open source projects get Gitar at no cost.
+    - Includes all the same features as the Pro plan.
+    what_you_get: >-
+      Gitar AI code review free for open source projects, with the same features
+      as the paid Pro plan: automated pull request reviews and summaries, and CI
+      failure analysis and fixes.
+    eligibility:
+      osi_license_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: Public repository on GitHub or GitLab under an OSI-approved license.
+    how_to_apply: Click Apply now in the Free for Open Source section of the Gitar
+      pricing page.
+    status: active
+    last_verified: '2026-12-11'
+    verification_source: >-
+      manual: www.sonarsource.com/plans-and-pricing/gitar live 2026-12-11; offer
+      read from the vendor's page. Found via README sponsor mining run-2026-09-07-20k
+      (PR #28).

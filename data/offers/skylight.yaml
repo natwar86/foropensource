@@ -1,0 +1,28 @@
+company: Skylight
+website: https://www.skylight.io
+categories:
+- monitoring
+offers:
+- product: Skylight for open source
+  offer_url: https://www.skylight.io/oss
+  verify_anchor:
+  - public performance reporting for open source apps
+  what_you_get: >-
+    A free Skylight account for performance monitoring of open source Ruby and Rails
+    apps. The catch: the app's performance dashboard is public, so contributors
+    can see it.
+  eligibility:
+    public_repo_required: true
+    applies_to: project
+    notes: >-
+      Source public on GitHub under an open source license; the app reachable on
+      the public internet with its main functionality free to use; the README links
+      to the public Skylight dashboard. Details at skylight.io/support/skylight-for-open-source.
+  how_to_apply: >-
+    Fill in the Sign up for free form on skylight.io/oss with the app's website;
+    Skylight sends setup steps after approval.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: www.skylight.io/oss live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).

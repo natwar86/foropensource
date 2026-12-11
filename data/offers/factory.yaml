@@ -1,0 +1,25 @@
+company: Factory
+website: https://factory.ai
+categories:
+- ai-ml
+offers:
+- product: Factory free access for open source contributors
+  offer_url: https://factory.com/oss
+  verify_anchor:
+  - free access to our AI-powered tools for open source contributors
+  what_you_get: >-
+    Free access to Factory's AI coding agents for open source contributors. The
+    page states no usage limits or duration, and approval is at Factory's discretion.
+  eligibility:
+    applies_to: contributors
+    notes: >-
+      Individuals apply, not projects. The form asks for sample contributions to
+      open source projects.
+  how_to_apply: >-
+    Fill in the Open Source Application form on the page: name, email, GitHub username
+    and sample open source contributions.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: factory.com/oss live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).

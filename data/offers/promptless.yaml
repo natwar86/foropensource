@@ -1,0 +1,28 @@
+company: Promptless
+website: https://promptless.ai
+categories:
+- documentation
+- ai-ml
+offers:
+- product: Promptless free for open source projects
+  offer_url: https://promptless.ai/docs/for-docs/start-here/open-source-quickstart
+  verify_anchor:
+  - Promptless is free for CNCF, Linux Foundation, and other eligible
+  - non-commercial open-source projects
+  what_you_get: >-
+    Free use of Promptless (paid plans start at $500 a month), which drafts documentation
+    updates, changelogs and translations from a project's pull requests and commits
+    and can open the PRs itself. The page states no limits or duration.
+  eligibility:
+    non_commercial_only: true
+    applies_to: project
+    notes: >-
+      CNCF and Linux Foundation projects qualify. Other non-commercial open source
+      projects qualify at Promptless's discretion.
+  how_to_apply: Email help@gopromptless.ai.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: promptless.ai/docs/for-docs/start-here/open-source-quickstart live 2026-12-11;
+    offer read from the vendor's page. Found via README sponsor mining run-2026-09-07-20k
+    (PR #28).

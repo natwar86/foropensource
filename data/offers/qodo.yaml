@@ -1,0 +1,27 @@
+company: Qodo
+website: https://www.qodo.ai
+categories:
+- ai-ml
+offers:
+- product: Qodo for Open Source
+  offer_url: https://www.qodo.ai/solutions/open-source/
+  verify_anchor:
+  - Automate pull request reviews for open source projects
+  - Select your open source repositories
+  what_you_get: >-
+    Free Qodo AI code review on open source repositories: multi-agent pull request
+    review with issues ranked by severity, fix prompts for coding agents, and checks
+    against linked requirements. Qodo otherwise has only a trial. The page states
+    no usage limits or duration.
+  eligibility:
+    applies_to: project
+    notes: >-
+      The pricing FAQ says qualified open source projects can apply, but states
+      no criteria.
+  how_to_apply: Install the Qodo Git marketplace app and select your open source
+    repositories.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: www.qodo.ai/solutions/open-source live 2026-12-11; offer read from the
+    vendor's page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

@@ -1,0 +1,33 @@
+company: LocalStack
+website: https://www.localstack.cloud
+categories:
+- testing
+offers:
+- product: Free LocalStack Ultimate license for open source projects
+  offer_url: https://www.localstack.cloud/localstack-open-source
+  verify_anchor:
+  - apply for a free LocalStack for AWS license (Ultimate tier)
+  - If you maintain a non-commercial, open-source project
+  what_you_get: >-
+    A free LocalStack for AWS license at the Ultimate tier, a free LocalStack for
+    Snowflake license, or both. Ultimate emulates 100+ AWS services locally, with
+    IAM policy enforcement and Cloud Pods for sharing state. The page states no
+    duration or seat limit. Approved projects are asked to show a "Tested with LocalStack"
+    or "Supported by LocalStack" badge.
+  eligibility:
+    osi_license_required: true
+    public_repo_required: true
+    active_development_required: true
+    non_commercial_only: true
+    applies_to: maintainer
+    notes: >-
+      The project must not be owned by a for-profit or earn revenue from paid versions,
+      support or add-ons; donations and sponsorships are fine. It needs a public
+      website or docs and commits in the last 3-6 months.
+  how_to_apply: Use the Apply now form on the open source page.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: www.localstack.cloud/localstack-open-source live 2026-12-11; offer read
+    from the vendor's page. Found via README sponsor mining run-2026-09-07-20k (PR
+    #28).

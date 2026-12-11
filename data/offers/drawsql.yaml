@@ -1,0 +1,25 @@
+company: DrawSQL
+website: https://drawsql.app
+categories:
+- design
+- database
+offers:
+- product: DrawSQL free access for established open source projects
+  offer_url: https://drawsql.app/pricing
+  verify_anchor:
+  - free access for established open-source projects
+  what_you_get: >-
+    Free access to DrawSQL, a tool for drawing and sharing database schema diagrams,
+    for established open source projects. The pricing FAQ names no plan, seat limit
+    or duration.
+  eligibility:
+    applies_to: project
+    notes: >-
+      The project must be "established"; the page does not define the term. No license
+      or commercial-use rule is stated.
+  how_to_apply: Email support@drawsql.app with details about the project.
+  status: active
+  last_verified: '2026-12-11'
+  verification_source: >-
+    manual: drawsql.app/pricing live 2026-12-11; offer read from the vendor's page.
+    Found via README sponsor mining run-2026-09-07-20k (PR #28).
