@@ -18,7 +18,7 @@ offers:
         criteria not published on the page.
     how_to_apply: Sign up on SonarQube Cloud and import the public open source repository; no separate application.
     status: active
-    last_verified: "2026-12-07"
+    last_verified: "2026-12-12"
     verification_source: "manual: commitment-to-open-source page live, states SonarQube Cloud is free for analyzing open source projects"
   - product: Gitar AI code review
     offer_url: https://www.sonarsource.com/plans-and-pricing/gitar/
@@ -37,7 +37,7 @@ offers:
     how_to_apply: Click Apply now in the Free for Open Source section of the Gitar
       pricing page.
     status: active
-    last_verified: '2026-12-11'
+    last_verified: "2026-12-12"
     verification_source: >-
       manual: www.sonarsource.com/plans-and-pricing/gitar live 2026-12-11; offer
       read from the vendor's page. Found via README sponsor mining run-2026-09-07-20k

@@ -22,7 +22,7 @@ offers:
       also covers personal public repositories.
   how_to_apply: Sign up at depfu.com with GitHub or GitLab and add the public repository.
   status: active
-  last_verified: '2026-12-11'
+  last_verified: "2026-12-12"
   verification_source: >-
     manual: depfu.com/for-open-source live 2026-12-11; offer read from the vendor's
     page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

@@ -26,7 +26,7 @@ offers:
       website or docs and commits in the last 3-6 months.
   how_to_apply: Use the Apply now form on the open source page.
   status: active
-  last_verified: '2026-12-11'
+  last_verified: "2026-12-12"
   verification_source: >-
     manual: www.localstack.cloud/localstack-open-source live 2026-12-11; offer read
     from the vendor's page. Found via README sponsor mining run-2026-09-07-20k (PR

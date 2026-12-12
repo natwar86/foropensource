@@ -28,7 +28,7 @@ offers:
     your role in it.
   renewal: Annual renewal while the project still qualifies
   status: active
-  last_verified: '2026-12-11'
+  last_verified: "2026-12-12"
   verification_source: >-
     manual: tinkerwell.app/open-source live 2026-12-11; offer read from the vendor's
     page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

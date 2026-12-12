@@ -17,7 +17,7 @@ offers:
     applies_to: project
   how_to_apply: Contact Testiny with the project details, as the pricing FAQ says.
   status: active
-  last_verified: '2026-12-11'
+  last_verified: "2026-12-12"
   verification_source: >-
     manual: www.testiny.io/pricing live 2026-12-11; offer read from the vendor's
     page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

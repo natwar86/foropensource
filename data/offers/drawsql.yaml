@@ -19,7 +19,7 @@ offers:
       or commercial-use rule is stated.
   how_to_apply: Email support@drawsql.app with details about the project.
   status: active
-  last_verified: '2026-12-11'
+  last_verified: "2026-12-12"
   verification_source: >-
     manual: drawsql.app/pricing live 2026-12-11; offer read from the vendor's page.
     Found via README sponsor mining run-2026-09-07-20k (PR #28).
