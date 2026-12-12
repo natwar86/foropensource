@@ -23,6 +23,6 @@ offers:
       Open a support request from the Hetzner Console that describes the
       integration, with the GitHub repository link and links to previous
       open source work.
-    status: stale
-    last_verified: "2026-10-12"
-    verification_source: "manual: docs.hetzner.com/cloud/api/faq/ entry 'Do you sponsor efforts to integrate Hetzner Cloud into Open Source libs?' read 2026-09-07; found via the Gentoo and Debian sponsor pages"
+    status: discontinued
+    last_verified: "2026-12-12"
+    verification_source: "manual: 2026-12-12 the Hetzner Cloud API FAQ no longer has the entry on sponsoring open source integrations, and hetzner.com/cloud has no open source credit. The only 50 EUR credit left is the generic new-customer promo."
