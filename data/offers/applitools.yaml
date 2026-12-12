@@ -21,6 +21,6 @@ offers:
       Click "Get Free License" on the offer page (routes to
       applitools.com/contact/sales/open-source) and submit the contact
       form.
-    status: stale
-    last_verified: "2026-08-17"
-    verification_source: "manual: applitools.com/open-source/ live, states free licenses for open source projects; limits/eligibility not published"
+    status: discontinued
+    last_verified: "2026-12-12"
+    verification_source: "manual: 2026-12-12 applitools.com/open-source/ and the apply form redirect away (Wayback last saw the page on 2026-07-17). A 2024 open source terms page is still online, but there is no way to apply."

@@ -5,7 +5,7 @@ offers:
   - product: Happo visual regression testing (free plan for open source projects)
     offer_url: https://happo.io/pricing
     verify_anchor:
-      - "Free plans are available for open source projects"
+      - "Is Happo free for open source"
     what_you_get: >-
       A free Happo plan for the open source project's visual regression
       tests, with screenshots in Chrome, Firefox, Safari, iOS Safari and
@@ -15,8 +15,8 @@ offers:
       notes: >-
         Open source projects; no further criteria are published.
     how_to_apply: >-
-      Use the "Talk to us" contact link on the pricing page and ask for the
-      open source plan.
-    status: stale
-    last_verified: "2026-10-05"
-    verification_source: "manual: happo.io/pricing FAQ 'Can I use Happo in my open source project?' read 2026-09-07. Found via the README sponsor-mining pilot."
+      Contact Happo from the pricing page, tell them about the project, and
+      ask for the open source plan.
+    status: active
+    last_verified: "2026-12-12"
+    verification_source: "manual: happo.io/pricing FAQ live 2026-12-12: 'Is Happo free for open source? Yes.' Anchor updated after the FAQ was reworded."

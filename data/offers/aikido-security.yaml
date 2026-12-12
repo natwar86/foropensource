@@ -18,6 +18,6 @@ offers:
         Eligibility checked case by case; email hovhannes@aikido.dev to
         confirm your project qualifies. No credit card required.
     how_to_apply: Sign in, create a workspace, then email hovhannes@aikido.dev for eligibility verification.
-    status: stale
-    last_verified: "2026-08-10"
-    verification_source: "manual: offer page live, headline 'Free AI Code Reviews for Open Source Projects — Forever' with eligibility check via email"
+    status: discontinued
+    last_verified: "2026-12-12"
+    verification_source: "manual: 2026-12-12 the offer page redirects to the general Code Quality page; pricing and /open-source have no open source offer."

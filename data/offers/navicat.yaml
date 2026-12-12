@@ -5,6 +5,7 @@ offers:
   - product: Navicat (Open Source Project License)
     offer_url: https://www.navicat.com/en/store/open-source
     verify_anchor:
+      - "Navicat Open Source Project"
       - "open source license"
     what_you_get: >-
       Complimentary Navicat license (database GUI/administration tools) for
@@ -25,6 +26,6 @@ offers:
       Application form on the offer page with project details (name, URL,
       description, developer count) and contact info; reviewed within 2
       business days.
-    status: stale
-    last_verified: "2026-11-16"
-    verification_source: "manual: navicat.com/en/store/open-source live, lists 7 eligibility criteria incl. OSI license and 3-month tenure"
+    status: active
+    last_verified: "2026-12-12"
+    verification_source: "manual: navicat.com/en/store/open-source live 2026-12-12 in a browser. The verifier's SSLError comes from the server omitting its intermediate certificate, not from the offer."

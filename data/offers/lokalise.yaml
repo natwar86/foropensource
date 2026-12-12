@@ -5,20 +5,21 @@ offers:
   - product: Lokalise for open source
     offer_url: https://lokalise.com/pricing/
     verify_anchor:
-      - "we offer lokalise for free to open source projects"
+      - "We offer Lokalise for free to open source non-profit projects"
     what_you_get: >-
-      Free use of the Lokalise localization/translation management platform
-      for open source projects (non-profits get a discount rather than a
-      free plan).
+      Free use of the Lokalise localization and translation management
+      platform for open source projects that are non-profit. Other
+      non-profit organizations get a discount rather than a free plan.
     eligibility:
       public_repo_required: true
+      non_commercial_only: true
       applies_to: project
       notes: >-
-        Open source projects; qualification is confirmed by Lokalise on
-        contact. Specific criteria are not published on the pricing page.
+        Open source projects that are non-profit; qualification is
+        confirmed by Lokalise on contact. Specific criteria are not published on the pricing page.
     how_to_apply: >-
       Contact Lokalise (via the contact option referenced in the pricing
       FAQ) to confirm the project qualifies for the free plan.
-    status: stale
-    last_verified: "2026-09-14"
-    verification_source: "manual: pricing page FAQ states 'We offer Lokalise for free to open source projects' (collapsed accordion, only visible after JS render); re-confirmed by screenshot 2026-07-20"
+    status: active
+    last_verified: "2026-12-12"
+    verification_source: "manual: lokalise.com/pricing FAQ live 2026-12-12: free for open source non-profit projects; other non-profits get a discount. Offer narrowed to non-profit open source."

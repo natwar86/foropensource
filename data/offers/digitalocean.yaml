@@ -19,8 +19,6 @@ offers:
       Application form on the Credits for Open Source page; review takes 7-10
       business days, notification by email.
     renewal: Annual re-application required; renewal not guaranteed, reminders start 65 days before expiration.
-    status: stale
-    last_verified: "2026-08-03"
-    verification_source: >-
-      manual: digitalocean.com/open-source live, describes credit grants for
-      OSI-licensed projects with annual renewal.
+    status: discontinued
+    last_verified: "2026-12-12"
+    verification_source: "manual: 2026-12-12 the credits-for-projects page redirects to the homepage and /open-source no longer mentions credits. ITS FOSS (2026-10-04) and Linux Magazine report the program closed to new applications and renewals."

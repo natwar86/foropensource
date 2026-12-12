@@ -2,20 +2,20 @@ company: Buildkite
 website: https://buildkite.com
 categories: [ci-cd]
 offers:
-  - product: Buildkite Pipelines (free Pro plan for open source)
+  - product: Buildkite Pipelines (special pricing for open source)
     offer_url: https://buildkite.com/pricing/
     verify_anchor:
-      - "free for open source projects"
+      - "Buildkite offers special pricing for open source projects"
     what_you_get: >-
-      Free access to the Pro plan (normally $30 USD per active user per month)
-      for open source projects; usage and inclusions are discussed with
-      Buildkite on a case-by-case basis.
+      Special pricing for open source projects. The pricing page no longer
+      says the plan is free or names the terms; Buildkite sets them after it
+      confirms the project is open source.
     eligibility:
       applies_to: project
       notes: Must be an open source project; approval handled case-by-case by Buildkite.
     how_to_apply: >-
-      Contact Buildkite to discuss usage and inclusions; no self-service
-      signup for the open source plan.
-    status: stale
-    last_verified: "2026-08-10"
-    verification_source: "manual: pricing page live, states 'Buildkite is free for open source projects' with contact-us application"
+      Contact Buildkite to confirm the project is open source; Buildkite
+      then enables the account. No self-service signup.
+    status: active
+    last_verified: "2026-12-12"
+    verification_source: "manual: buildkite.com/pricing FAQ live 2026-12-12: 'Buildkite offers special pricing for open source projects'; the page no longer says free. Offer reworded to match."

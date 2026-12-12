@@ -5,23 +5,26 @@ offers:
   - product: CppDepend Pro (Open Source Contributor License)
     offer_url: https://www.cppdepend.com/cppdepend-for-oss
     verify_anchor:
-      - "Free CppDepend Pro License for Open Source Contributors"
+      - "Free for open source"
     what_you_get: >-
       Free CppDepend Pro license (C/C++ static analysis: code quality
       metrics, dependency analysis, code review automation, reports) for
-      active open source contributors; reported as a 1-year license.
+      active C and C++ open source contributors on non-commercial
+      projects.
     eligibility:
       min_project_age_months: 3
       active_development_required: true
+      non_commercial_only: true
       applies_to: contributors
       notes: >-
         Applicant must be a project lead or active committer with at least
         three months of contributions and active community engagement.
+        The project must be non-commercial, meet the Open Source
+        Definition, and have a dedicated website and an active community.
         Requires adding the CppDepend logo with a link on the project page.
     how_to_apply: >-
       Add the CppDepend logo/link to the project page, then email
       support@cppdepend.com with your name and project URL.
-    renewal: 1-year license (re-request for renewal).
-    status: stale
-    last_verified: "2026-11-23"
-    verification_source: "manual: offer page live (references v2026.1), states free Pro license for project leads/active committers with 3+ months of contributions"
+    status: active
+    last_verified: "2026-12-12"
+    verification_source: "manual: cppdepend.com/cppdepend-for-oss live 2026-12-12 (the verifier's 404 did not reproduce). Page no longer states a 1-year term; non-commercial requirement added."

@@ -23,6 +23,6 @@ offers:
       Small projects: sign up for a Graphite Standard annual plan and
       eligibility is auto-detected. Larger projects: contact Graphite with
       your GitHub org, website, and project description.
-    status: stale
-    last_verified: "2026-10-26"
-    verification_source: "manual: graphite.com/blog/startup-program-announcement live, 'Graphite is now free for startups and open source projects' with Standard-plan OSS terms"
+    status: discontinued
+    last_verified: "2026-12-12"
+    verification_source: "manual: 2026-12-12 the program blog post, docs page and /open-source all return 404 (Wayback last saw the post on 2026-08-19); docs list only a free Hobby plan and paid plans."
