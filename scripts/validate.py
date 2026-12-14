@@ -17,7 +17,7 @@ SCHEMA_PATH = ROOT / "schemas" / "offer.schema.json"
 
 
 def main() -> int:
-    schema = json.loads(SCHEMA_PATH.read_text())
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
 
     files = sorted(OFFERS_DIR.glob("*.yaml"))
@@ -29,7 +29,7 @@ def main() -> int:
     seen_companies: dict[str, Path] = {}
     for path in files:
         try:
-            doc = yaml.safe_load(path.read_text())
+            doc = yaml.safe_load(path.read_text(encoding="utf-8"))
         except yaml.YAMLError as exc:
             print(f"FAIL {path.name}: YAML parse error: {exc}", file=sys.stderr)
             errors += 1
