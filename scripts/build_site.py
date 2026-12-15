@@ -32,6 +32,7 @@ RULES_PATH = ROOT / "matching" / "rules.yaml"
 SPONSORSHIPS_CSV = ROOT / "data" / "exports" / "company-sponsorships.csv"
 PROJECTS_CSV = ROOT / "data" / "exports" / "sponsored-projects.csv"
 OUT_DIR = ROOT / "_site"
+BADGES_DIR = ROOT / "assets" / "badges"
 
 REPO_URL = "https://github.com/natwar86/foropensource"
 SITE_URL = "https://foropensource.com"
@@ -249,6 +250,52 @@ def doc_status(doc: dict) -> str:
     if any(s == "stale" for s in sts):
         return "stale"
     return "discontinued"
+
+
+_FREE_RE = re.compile(
+    r"\bfree\b|no[- ]cost|zero cost|\$0\b|complimentary|100% off|at no charge|full access",
+    re.I)
+
+
+def badge_variant(doc: dict) -> str:
+    """Pick the badge wording (a file in assets/badges/) from the offer data.
+
+    The badge must not overstate the offer: credits and discounts get their
+    own wording, and a company with no live offer gets a plain "listed" mark.
+    """
+    def kind(o: dict) -> str:
+        text = f"{o.get('product', '')} {o.get('what_you_get', '')}"
+        if _FREE_RE.search(text):
+            elig = o.get("eligibility") or {}
+            return "maintainers" if elig.get("applies_to") == "maintainer" else "free"
+        return "credits" if re.search(r"credit", text, re.I) else "discount"
+
+    kinds = {kind(o) for o in doc["offers"] if offer_status(o) != "discontinued"}
+    for k in ("free", "maintainers", "credits", "discount"):
+        if k in kinds:
+            return k
+    return "listed"
+
+
+def badge_box(doc: dict) -> str:
+    """Badge preview and embed code for the vendor, on its company page."""
+    slug, company = doc["slug"], doc["company"]
+    page_url = f"{SITE_URL}/company/{slug}/"
+    alt = {"free": "Free for open source", "maintainers": "Free for OSS maintainers",
+           "credits": "Credits for open source", "discount": "Open source discount",
+           }.get(badge_variant(doc), "Listed on foropensource") + " - verified by foropensource.com"
+    html_code = (f'<a href="{page_url}"><img src="{SITE_URL}/badge/{slug}.svg" '
+                 f'alt="{alt}" height="44"></a>')
+    md_code = f"[![{alt}]({SITE_URL}/badge/{slug}-small.svg)]({page_url})"
+    return f"""<details class="badge-box">
+<summary>Work at {esc(short_name(company))}? Add the badge to your open source page</summary>
+<p>Show maintainers that your offer is listed and verified. The badge follows the
+page's light or dark theme and links back to this record.</p>
+<div class="badge-prev"><img src="/badge/{esc(slug)}.svg" alt="{alt}" height="44">
+<img src="/badge/{esc(slug)}-small.svg" alt="{alt}" height="20"></div>
+<div class="k">Website (HTML)</div><pre>{esc(html_code)}</pre>
+<div class="k">README (Markdown)</div><pre>{esc(md_code)}</pre>
+</details>"""
 
 
 def requirement_tokens(elig: dict) -> list[str]:
@@ -482,6 +529,14 @@ a{color:inherit}
   color:var(--ink-2);font-size:.92rem;border-radius:0 4px 4px 0}
 .note strong{color:var(--ink)}
 .pnote{color:var(--muted);font-size:.9rem;margin:22px 0}
+.badge-box{border:1px solid var(--line-strong);border-radius:8px;background:var(--card);padding:0 18px;margin:0 0 40px}
+.badge-box summary{cursor:pointer;padding:14px 0;font-family:var(--mono);font-size:.8rem;color:var(--ink-2)}
+.badge-box p{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.badge-prev{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:6px}
+.badge-box .k{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.badge-box pre{font-family:var(--mono);font-size:.74rem;background:var(--paper);border:1px solid var(--line);border-radius:6px;
+  padding:10px 12px;margin:0 0 4px;white-space:pre-wrap;word-break:break-all}
+.badge-box pre:last-child{margin-bottom:18px}
 .pnote a{color:var(--link);text-decoration:none}.pnote a:hover{text-decoration:underline}
 
 /* directory header + filter */
@@ -1477,6 +1532,7 @@ def build_company_page(doc: dict) -> str:
 <a href="{REPO_URL}/blob/main/data/offers/{esc(doc['slug'])}.yaml" target="_blank" rel="noopener">Fix it on GitHub</a>.
 Not sure you qualify? <a href="/#check">Match your repo</a> against all
 {esc(doc['total_offers'])} offers{f", or browse {cat_links}" if cat_links else ""}.</p>
+{badge_box(doc)}
 </div>"""
     return page(
         title=fit_title(
@@ -2185,6 +2241,16 @@ def main() -> int:
             urls.append((f"/sponsors/{p['slug']}/", last_verified))
     else:
         projects = []
+
+    # Per-company badges: /badge/<slug>.svg (44 px) and -small.svg (20 px).
+    # Lapsed companies get the plain "listed" mark, so an embedded badge never
+    # breaks and never claims an offer that has ended.
+    badge_out = OUT_DIR / "badge"
+    badge_out.mkdir(exist_ok=True)
+    for d, v in [(d, badge_variant(d)) for d in docs] + [(d, "listed") for d in dead_docs]:
+        for suffix in ("", "-small"):
+            (badge_out / f"{d['slug']}{suffix}.svg").write_bytes(
+                (BADGES_DIR / f"{v}{suffix}.svg").read_bytes())
 
     (OUT_DIR / "CNAME").write_text("foropensource.com\n")
     (OUT_DIR / "404.html").write_text(build_404())
