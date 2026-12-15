@@ -1,0 +1,37 @@
+company: Phare
+website: https://phare.io
+categories: [monitoring]
+offers:
+  - product: Phare for Good (open-source program)
+    offer_url: https://phare.io/for-good/open-source
+    verify_anchor:
+      - "Active open-source projects get free access to Phare uptime monitoring"
+      - "Full access to core monitoring features with generous quotas and no credit card required"
+      - "Send an email to support@phare.io"
+    what_you_get: >-
+      Full access to core Phare monitoring features with generous quotas
+      tailored to project size: 30-second uptime checks from European edge
+      locations, SSL/TLS certificate monitoring, alerts via Discord, Slack,
+      Telegram, email and webhooks, incident management, branded status pages
+      on custom domains with automatic SSL, maintenance windows, and unlimited
+      team members and projects. SMS alerts are generally excluded.
+    eligibility:
+      active_development_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        For active open-source projects that share their codebase with the
+        community. Quotas scale with project size. SMS alerts are generally
+        excluded to keep the program sustainable and may be considered
+        case-by-case.
+    how_to_apply: >-
+      Email support@phare.io with a short description of the project and a
+      link to its public repository (GitHub, GitLab, etc.). Applications are
+      usually reviewed within 24 hours; existing accounts are upgraded
+      directly.
+    status: active
+    last_verified: "2026-12-14"
+    verification_source: >-
+      manual: official Phare for Good open-source page checked 2026-12-14;
+      eligibility, included features, email application, quota scaling and
+      SMS caveat confirmed.
