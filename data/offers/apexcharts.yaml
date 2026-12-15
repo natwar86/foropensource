@@ -1,0 +1,32 @@
+company: ApexCharts
+website: https://apexcharts.com
+categories: [design, analytics]
+offers:
+  - product: ApexCharts, ApexMaps and ApexGrid (free license for open-source projects)
+    offer_url: https://apexcharts.com/blog/free-for-open-source-projects/
+    verify_anchor:
+      - "free open-source projects can bundle and redistribute ApexCharts"
+    what_you_get: >-
+      Free open-source projects may bundle and redistribute ApexCharts,
+      ApexMaps and ApexGrid at no cost, with no OEM license and nothing to
+      sign. The exception covers every version released under the current
+      license. It covers community plugins, cards, extensions, integrations
+      and framework wrappers.
+    eligibility:
+      osi_license_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        The project must be distributed free of charge, with no paid edition,
+        paid features or paid hosting. It must be maintained by individuals or
+        by an organization under $2M in annual revenue or funding, and it must
+        not itself be a charting library offered as an alternative to
+        ApexCharts. The full text is in the Open-Source Projects section of the
+        ApexCharts license.
+    how_to_apply: No application; the exception is part of the license and applies automatically.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: apexcharts.com blog post of 2026-12-08 live 2026-12-15; license
+      exception and qualifying rules read from the vendor's page. Found via
+      discovery sweep 2026-12 (private PR #40).

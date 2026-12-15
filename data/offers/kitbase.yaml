@@ -1,0 +1,32 @@
+company: Kitbase
+website: https://kitbase.dev
+categories: [analytics]
+offers:
+  - product: Kitbase Open Source Program
+    offer_url: https://kitbase.dev/open-source
+    verify_anchor:
+      - "100% free for qualifying open source projects"
+    what_you_get: >-
+      Kitbase web and product analytics free for qualifying open source
+      projects: unlimited events and unlimited team members, with full access
+      to all features and no trial period or feature gates.
+    eligibility:
+      osi_license_required: true
+      active_development_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        The project needs recent activity (commits, issues or releases within
+        the last year). Commercial products with an open source wrapper and
+        open-core business models do not qualify. Access lasts as long as the
+        project stays open source and actively maintained; Kitbase may check
+        eligibility once a year.
+    how_to_apply: >-
+      Fill in the application form on the open source page with the project
+      URL and a short description. Review usually takes 1-2 business days.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: kitbase.dev/open-source live 2026-12-15; offer, criteria and
+      application form read from the vendor's page. Found via discovery sweep
+      2026-12 (private PR #40).

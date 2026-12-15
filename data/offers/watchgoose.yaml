@@ -1,0 +1,34 @@
+company: Watchgoose
+website: https://watchgoose.com
+categories: [monitoring]
+offers:
+  - product: Watchgoose Open Source program (any paid plan free)
+    offer_url: https://watchgoose.com/open-source/
+    verify_anchor:
+      - "Free monitoring for Open Source projects"
+    what_you_get: >-
+      Any Watchgoose paid plan free, matched to the project's needs, for
+      dead man's switch monitoring of cron jobs, backups, CI schedules,
+      scheduled AI agents and community services. Grants have no scheduled
+      end while the project stays eligible.
+    eligibility:
+      osi_license_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        Good fits are public repositories under an OSI-approved license,
+        nonprofit organizations, or community services that run real project
+        infrastructure. Personal dotfiles, private client work and inactive
+        repositories do not qualify. A README badge or mention is requested
+        but not required.
+    how_to_apply: >-
+      Email support@watchgoose.com with the project URL, its license, what you
+      want to monitor, and the account email that should receive the code.
+      Applications are reviewed by hand.
+    renewal: Eligibility is reviewed once a year; no renewal or new code needed.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: watchgoose.com/open-source live 2026-12-15; offer, eligibility
+      and email application read from the vendor's page. Found via discovery
+      sweep 2026-12 (private PR #40).

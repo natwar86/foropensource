@@ -1,0 +1,25 @@
+company: Chonk
+website: https://chonk.gg
+categories: [ide-tools]
+offers:
+  - product: Chonk desktop app for GitHub pull request review (free for public repositories)
+    offer_url: https://chonk.gg/
+    verify_anchor:
+      - "Free for public repositories"
+    what_you_get: >-
+      The Chonk desktop app (macOS and Linux) free with no time limit for
+      public repositories: a pull request inbox with custom groups and rules,
+      incremental diff review, and inline discussion threads with a coding
+      agent. Private repositories and local changes need a $49 one-time
+      license.
+    eligibility:
+      public_repo_required: true
+      applies_to: project
+      notes: Any public GitHub repository qualifies; there is no separate open source check.
+    how_to_apply: No application; download the app and connect a public repository.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: chonk.gg pricing section live 2026-12-15, states free for public
+      repositories with no time limit. Found via discovery sweep 2026-12
+      (private PR #40).

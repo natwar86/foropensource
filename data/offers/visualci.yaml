@@ -1,0 +1,30 @@
+company: VisualCI
+website: https://visualci.com
+categories: [testing, ci-cd]
+offers:
+  - product: VisualCI visual regression testing (1,000,000 credits a month for open source)
+    offer_url: https://visualci.com/pricing
+    verify_anchor:
+      - "Each organization gets 1,000,000 credits a month for its open source projects"
+    what_you_get: >-
+      1,000,000 VisualCI credits a month for open source projects, on the Free
+      or the Team plan, for visual regression and snapshot testing of
+      screenshots, PDFs, JSON, HTML and text. One credit covers one snapshot
+      check. For scale, the Team plan is $29 a month for 1,000,000 credits.
+    eligibility:
+      osi_license_required: true
+      public_repo_required: true
+      applies_to: organization
+      notes: >-
+        A project linked to a public github.com or gitlab.com repository with
+        an OSI-approved licence counts as open source. The allowance is per
+        organization, for all its open source projects.
+    how_to_apply: >-
+      No application: VisualCI reads the licence when you link the
+      repository and applies the credits automatically.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: visualci.com/pricing live 2026-12-15, section "Free for open
+      source" read from the vendor's page. Found via discovery sweep 2026-12
+      (private PR #40).

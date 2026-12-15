@@ -1,0 +1,30 @@
+company: Tracebit
+website: https://tracebit.com
+categories: [security, ci-cd]
+offers:
+  - product: Tracebit Community Edition (unlimited canary credentials for open source maintainers)
+    offer_url: https://tracebit.com/blog/announcing-tracebit-open-source-program
+    verify_anchor:
+      - "unlimited free canary credentials for maintainers"
+    what_you_get: >-
+      Unlimited free security canary credentials for use across all of a
+      maintainer's public open source repositories, through Tracebit
+      Community Edition. Canaries are decoy credentials that alert when
+      someone tries to use them, for example after a CI/CD compromise.
+    eligibility:
+      public_repo_required: true
+      applies_to: maintainer
+      notes: >-
+        Open to maintainers of projects of every size. In return, Tracebit asks
+        you to display a "Protected by Tracebit" badge in the README of each
+        covered repository.
+    how_to_apply: >-
+      Sign up for Tracebit Community Edition and tell Tracebit you maintain
+      open source projects; they enable unlimited canary credentials for those
+      repositories.
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: >-
+      manual: Tracebit blog announcement of 2026-10-15 live 2026-12-15; offer
+      and badge requirement read from the vendor's page. Found via discovery
+      sweep 2026-12 (private PR #40).
