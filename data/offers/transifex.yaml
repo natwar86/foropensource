@@ -19,6 +19,6 @@ offers:
     how_to_apply: >-
       Sign up via the "Use Transifex for Free" link on the open source page
       (app.transifex.com/signup); eligibility is based on the stated criteria.
-    status: stale
-    last_verified: "2026-12-07"
-    verification_source: "manual: open-source page live, states Transifex free for OSI-licensed non-commercial projects"
+    status: discontinued
+    last_verified: "2026-12-15"
+    verification_source: "manual: Transifex acquired by XTM; transifex.com/open-source redirects to xtm.ai/transifex on 2026-12-15, which has no open source offer"

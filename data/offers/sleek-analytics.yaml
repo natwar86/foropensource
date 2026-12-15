@@ -17,6 +17,6 @@ offers:
       Application form on the page (name, email, project name, website,
       GitHub URL); response within a few days.
     renewal: Free period is 1 year.
-    status: stale
-    last_verified: "2026-12-07"
-    verification_source: "manual: getsleek.io/oss live, states 1 year free Pro plan for OSS maintainers"
+    status: discontinued
+    last_verified: "2026-12-15"
+    verification_source: "manual: getsleek.io and getsleek.io/oss return HTTP 402 DEPLOYMENT_DISABLED on 2026-12-15; site offline"

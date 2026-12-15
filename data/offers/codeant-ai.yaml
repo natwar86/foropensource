@@ -17,6 +17,6 @@ offers:
     how_to_apply: >-
       Email amartya@codeant.ai with subject "Open Source Work" (link on the
       pricing page).
-    status: stale
-    last_verified: "2026-11-09"
-    verification_source: "manual: pricing page live, banner '100% OFF FOR OPEN SOURCE' with contact email"
+    status: discontinued
+    last_verified: "2026-12-15"
+    verification_source: "manual: pricing page redesigned by 2026-12-15; open source banner and contact email removed, only a general free tier for up to 10 developers remains; no OSS page found"

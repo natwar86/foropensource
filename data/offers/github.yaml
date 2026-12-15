@@ -25,6 +25,8 @@ offers:
     verification_source: "manual: GitHub Docs page live, states Copilot Pro free for maintainers of popular open-source repositories, monthly re-evaluation"
   - product: GitHub Actions, Packages and paid-tier features on public repositories
     offer_url: https://github.com/pricing
+    verify_anchor:
+      - "Minutes are free for public repositories"
     what_you_get: >-
       GitHub Actions CI/CD minutes and Packages storage are free for public
       repositories on all plans (private-repo quotas like 2,000 minutes/500MB
@@ -35,6 +37,6 @@ offers:
       public_repo_required: true
       applies_to: project
     how_to_apply: No application; benefits apply automatically to public repositories.
-    status: stale
-    last_verified: "2026-10-19"
-    verification_source: "manual: pricing page live, Actions/Packages and several features marked 'Free for public repositories'"
+    status: active
+    last_verified: "2026-12-15"
+    verification_source: "manual: github.com/pricing live 2026-12-15, Actions minutes and Packages marked 'Free for public repositories'; stale flag was a false positive"
