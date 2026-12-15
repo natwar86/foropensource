@@ -19,6 +19,6 @@ offers:
     how_to_apply: >-
       Sign up via the "Use Transifex for Free" link on the open source page
       (app.transifex.com/signup); eligibility is based on the stated criteria.
-    status: active
+    status: stale
     last_verified: "2026-12-07"
     verification_source: "manual: open-source page live, states Transifex free for OSI-licensed non-commercial projects"

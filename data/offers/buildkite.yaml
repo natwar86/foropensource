@@ -17,5 +17,5 @@ offers:
       Contact Buildkite to confirm the project is open source; Buildkite
       then enables the account. No self-service signup.
     status: active
-    last_verified: "2026-12-12"
+    last_verified: "2026-12-15"
     verification_source: "manual: buildkite.com/pricing FAQ live 2026-12-12: 'Buildkite offers special pricing for open source projects'; the page no longer says free. Offer reworded to match."
