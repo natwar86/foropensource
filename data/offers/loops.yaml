@@ -1,0 +1,37 @@
+company: Loops
+website: https://loops.so
+categories: [email]
+offers:
+  - product: Loops for Open Source
+    offer_url: https://loops.so/open-source
+    verify_anchor:
+      - "Loops is now free for open-source projects"
+      - "free while you have under 50,000 subscribed contacts"
+    what_you_get: >-
+      Free Loops email for approved open-source projects: up to 50,000
+      subscribed contacts, unlimited marketing, product and transactional
+      sends, every feature included and no Loops branding. Normally $249 a
+      month. No time limit while the project stays under 50,000 subscribed
+      contacts; above that, standard Loops pricing applies.
+    eligibility:
+      osi_license_required: true
+      public_repo_required: true
+      active_development_required: true
+      applies_to: project
+      notes: >-
+        A maintainer who can speak for the project applies. The emails must be
+        the project's own, sent to its users (release notes, newsletters,
+        account emails). Open-core projects with a paid or hosted version
+        qualify. For projects starting on Loops, not existing paid accounts
+        switching over.
+    how_to_apply: >-
+      Fill in the form on loops.so/open-source with the project name, GitHub
+      repository and an email address. Loops reviews every application and
+      replies by email.
+    status: active
+    last_verified: "2026-12-19"
+    verification_source: >-
+      manual: loops.so/open-source checked 2026-12-19; 50,000-contact limit,
+      unlimited sends, no time limit, OSI/public/active eligibility and
+      new-accounts-only rule confirmed. Announced by Loops co-founder Chris
+      Frantz on X, 2026-12-18.
