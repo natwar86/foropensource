@@ -1,0 +1,45 @@
+company: Vultr
+website: https://www.vultr.com
+categories: [hosting]
+offers:
+  - product: Vultr Open Source Credits Program
+    offer_url: https://discover.vultr.com/open-source-credits
+    verify_anchor:
+      - "Credits for the services behind your project"
+      - "Public repository on any hosting platform"
+      - "Credits are valid for 12 months"
+    what_you_get: >-
+      Annual credits for Vultr core cloud services, tiered by project adoption:
+      Starter $500/year (100+ repository stars), Growth $2,500/year (1,000+
+      stars), and Flagship up to $30,000/year (10,000+ stars). Everyone starts
+      at Starter; Growth and Flagship allocations are limited and require a
+      usage review. Starter credits are issued as email coupon codes. Credits
+      can fund Cloud Compute, Optimized Cloud Compute, Bare Metal, Object
+      Storage, Block Storage, Kubernetes Engine, Managed Databases, and Load
+      Balancers. GPU products are excluded.
+    eligibility:
+      osi_license_required: true
+      active_development_required: true
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        Public repository on any hosting platform, OSI-approved license,
+        commits within the past 90 days, and evidence of adoption such as
+        stars, downloads, deployments, or dependent projects. Projects with
+        fewer than 100 stars may still be considered when other adoption
+        evidence is provided. Commercial products with an open-source
+        component are not eligible. A Vultr logo and link must appear in the
+        project's README or on its website.
+    how_to_apply: >-
+      Complete the Vultr Open Source Credits Program application form linked
+      from the official program page. Starter credits are issued by email;
+      Growth and Flagship credits are allocated by the Vultr team after a
+      usage review.
+    renewal: Current program page says credits last 12 months and renewal requires a new application and review; the October 6, 2026 announcement instead says credits renew automatically while the project remains eligible. Confirm the applicable rule with Vultr.
+    status: active
+    last_verified: "2026-12-20"
+    verification_source: >-
+      manual: official Vultr Open Source Credits page checked 2026-12-20;
+      grant tiers, eligibility, covered services, GPU exclusions, attribution
+      requirement, 12-month term and renewal process confirmed. Official
+      program announcement dated 2026-10-06.
