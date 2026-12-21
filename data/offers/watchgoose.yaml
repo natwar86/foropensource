@@ -27,7 +27,7 @@ offers:
       Applications are reviewed by hand.
     renewal: Eligibility is reviewed once a year; no renewal or new code needed.
     status: active
-    last_verified: "2026-12-15"
+    last_verified: "2026-12-21"
     verification_source: >-
       manual: watchgoose.com/open-source live 2026-12-15; offer, eligibility
       and email application read from the vendor's page. Found via discovery

@@ -23,7 +23,7 @@ offers:
       No application: VisualCI reads the licence when you link the
       repository and applies the credits automatically.
     status: active
-    last_verified: "2026-12-15"
+    last_verified: "2026-12-21"
     verification_source: >-
       manual: visualci.com/pricing live 2026-12-15, section "Free for open
       source" read from the vendor's page. Found via discovery sweep 2026-12
