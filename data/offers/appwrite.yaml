@@ -1,0 +1,27 @@
+company: Appwrite
+website: https://appwrite.io
+categories:
+- database
+- auth
+- hosting
+offers:
+- product: Appwrite OSS Program
+  offer_url: https://appwrite.io/blog/post/announcing-the-appwrite-oss-program
+  verify_anchor:
+  - you will receive a free Appwrite Pro subscription
+  - gives qualifying open source maintainers free access to Appwrite Pro
+  what_you_get: A free Appwrite Pro subscription on Appwrite Cloud (auth, database, storage,
+    functions and hosting).
+  eligibility:
+    osi_license_required: true
+    active_development_required: true
+    public_repo_required: true
+    applies_to: maintainer
+    notes: The project needs a GitHub repository with at least 15 contributions and 100 stars,
+      and must be nonprofit or pre-revenue. Acceptance is at Appwrite's discretion.
+  how_to_apply: Fill in the OSS program form linked from the announcement post.
+  renewal: The program has no fixed end date and is reviewed annually.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: appwrite.io/blog/post/announcing-the-appwrite-oss-program
+    live 2026-12-24; offer read from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

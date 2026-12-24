@@ -1,0 +1,23 @@
+company: RunsOn
+website: https://runs-on.com
+categories:
+- ci-cd
+offers:
+- product: RunsOn free license
+  offer_url: https://runs-on.com/billing/free/
+  verify_anchor:
+  - open-source, educational, and personal non-commercial projects can create a free RunsOn
+    license key
+  what_you_get: 'A free license key for the full RunsOn product: self-hosted GitHub Actions
+    runners in your own AWS account. You still pay AWS for the infrastructure.'
+  eligibility:
+    non_commercial_only: true
+    applies_to: project
+    notes: Also open to nonprofit, educational and personal projects. You must publish a public
+      acknowledgement with a link to runs-on.com. No paid support is included, and the license
+      can be revoked if you stop qualifying.
+  how_to_apply: Create the license key with the form on the offer page.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: runs-on.com/billing/free/ live 2026-12-24; offer read from
+    the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

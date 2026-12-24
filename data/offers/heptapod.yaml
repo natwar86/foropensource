@@ -1,0 +1,20 @@
+company: Heptapod
+website: https://heptapod.net
+categories:
+- hosting
+offers:
+- product: foss.heptapod.net
+  offer_url: https://heptapod.net/
+  verify_anchor:
+  - We also offer free hosting for FOSS projects
+  - Free Git and Mercurial hosting for Free and Open Source Software
+  what_you_get: Free Git and Mercurial repository hosting on foss.heptapod.net, a GitLab-based
+    instance for free and open source projects.
+  eligibility:
+    applies_to: project
+    notes: For free and open source software. The page states no detailed rules.
+  how_to_apply: Request hosting through foss.heptapod.net, linked from the home page.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: heptapod.net/ live 2026-12-24; offer read from the vendor''s
+    page. Found via README sponsor mining run-2026-12-24-50k.'

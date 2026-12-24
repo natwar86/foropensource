@@ -1,0 +1,24 @@
+company: Simafri
+website: https://simafri.com
+categories:
+- hosting
+offers:
+- product: Simafri VPS for Open Source
+  offer_url: https://simafri.com/en/free-vps-for-open-source-projects/
+  verify_anchor:
+  - Simafri VPS for Open Source is a free VPS for open source projects
+  - The program is open to projects that meet these conditions
+  what_you_get: A free managed VPS (2 vCPU, 4 GB of memory, 50 GB of storage) for as long
+    as the project lives, with monitoring, system updates and nightly backups. For a demo,
+    documentation or a forum. Subject to available stock.
+  eligibility:
+    active_development_required: true
+    applies_to: project
+    notes: Needs a recognized open source license, a named maintainer and a real need for
+      a server. No commercial offer may run on the server. The project must state 'Hosting
+      sponsored by Simafri (managed VPS)' in its README and on its site.
+  how_to_apply: Use 'Present my project' on the offer page.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: simafri.com/en/free-vps-for-open-source-projects/ live 2026-12-24;
+    offer read from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

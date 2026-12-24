@@ -1,0 +1,23 @@
+company: Zopdev
+website: https://zop.dev
+categories:
+- hosting
+offers:
+- product: ZopCloud for Open Source
+  offer_url: https://zop.dev/zopcloud/oss
+  verify_anchor:
+  - Approved projects get credit to host their apps, demos and docs
+  - Apply for the open source programme
+  what_you_get: ZopCloud hosting credit for approved projects, to host apps, demos and docs
+    without a cloud account. The page states no credit amount.
+  eligibility:
+    public_repo_required: true
+    applies_to: project
+    notes: Aimed at maintainers, contributors who build templates or examples, and community
+      projects with outside contributors. No license rule or star minimum is stated.
+  how_to_apply: Fill in the form on the offer page with your GitHub username, repository link
+    and planned use. Zopdev says it replies within 7 days.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: zop.dev/zopcloud/oss live 2026-12-24; offer read from the
+    vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

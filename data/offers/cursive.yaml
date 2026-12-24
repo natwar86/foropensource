@@ -1,0 +1,23 @@
+company: Cursive
+website: https://cursive-ide.com
+categories:
+- ide-tools
+offers:
+- product: Cursive non-commercial license
+  offer_url: https://cursive-ide.com/buy.html
+  verify_anchor:
+  - Free licence available to individuals for non-commercial use, including personal hacking,
+    open-source
+  what_you_get: A free license for Cursive, the Clojure plugin for IntelliJ IDEA, for individuals
+    who do non-commercial work, open source included.
+  eligibility:
+    non_commercial_only: true
+    applies_to: contributors
+    notes: Issued to individuals, not projects. Also covers personal and student work. It
+      may not be used for commercial development.
+  how_to_apply: Get the non-commercial license from the buy page.
+  renewal: Valid for 6 months and renewable.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: cursive-ide.com/buy.html live 2026-12-24; offer read from
+    the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

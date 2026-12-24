@@ -1,0 +1,25 @@
+company: Wallaby.js
+website: https://wallabyjs.com
+categories:
+- testing
+- ide-tools
+offers:
+- product: Wallaby.js Open Source License
+  offer_url: https://wallabyjs.com/oss/
+  verify_anchor:
+  - Wallaby supports non-commercial open source projects
+  - then you may use the free Wallaby Open Source License
+  what_you_get: Free Wallaby.js license, an editor-integrated JavaScript and TypeScript test
+    runner, for work on non-commercial open source projects.
+  eligibility:
+    non_commercial_only: true
+    public_repo_required: true
+    applies_to: contributors
+    notes: Open to owners, contributors and people who run an open source project's tests.
+      The project must be public on GitHub with an open source license, and must not sell
+      paid versions or commercial services around it.
+  how_to_apply: Enter your email on the offer page and accept the open source EULA.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: wallabyjs.com/oss/ live 2026-12-24; offer read from the vendor''s
+    page. Found via README sponsor mining run-2026-12-24-50k.'

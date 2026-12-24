@@ -1,0 +1,19 @@
+company: Chatwoot
+website: https://www.chatwoot.com
+categories:
+- communication
+offers:
+- product: Chatwoot Cloud Startups plan
+  offer_url: https://www.chatwoot.com/pricing
+  verify_anchor:
+  - we offer the Startups plan free of charge for open source projects
+  what_you_get: The Startups plan of Chatwoot's hosted customer support platform, free of
+    charge. It is listed at $19 per agent per month.
+  eligibility:
+    applies_to: project
+    notes: Also open to nonprofits. The page states no license, size or activity rule.
+  how_to_apply: Email hello@chatwoot.com with details about what you are building.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: www.chatwoot.com/pricing live 2026-12-24; offer read from
+    the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

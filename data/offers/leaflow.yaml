@@ -1,0 +1,29 @@
+company: Leaflow
+website: https://leaflow.net
+categories:
+- hosting
+- ai-ml
+offers:
+- product: Leaflow Open Source Program
+  offer_url: https://leaflow.net/open-source/
+  verify_anchor:
+  - Helping ambitious open-source projects go further
+  - apply for cloud server and Model API sponsorship
+  what_you_get: Sponsored cloud servers and AI model API credits, sized case by case to the
+    project's workload, plus a project space with monitoring and status pages.
+  eligibility:
+    osi_license_required: true
+    active_development_required: true
+    public_repo_required: true
+    applies_to: project
+    notes: The standard track needs 500+ GitHub stars and maintenance activity in the past
+      90 days. Smaller projects can use the early-stage track after 30 days of public work
+      with evidence of real users. A Leaflow badge must be in the README before applying and
+      stay there. Company-owned and venture-backed products are excluded.
+  how_to_apply: Add a Leaflow badge to the README, then apply from the offer page as the owner
+    or a core maintainer.
+  renewal: Reviewed periodically against activity, usage and badge visibility.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: leaflow.net/open-source/ live 2026-12-24; offer read from
+    the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'
