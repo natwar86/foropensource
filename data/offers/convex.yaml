@@ -16,12 +16,11 @@ offers:
       notes: >-
         Project must be actively maintained and fully open source, be built
         with Convex or planning to integrate it, and support the developer
-        ecosystem (tools, libraries, or resources). Funded companies and
-        startups are directed to the separate Convex for Startups program.
+        ecosystem (tools, libraries, or resources). Startups that build open source software qualify. Companies that raised funding are asked to use the separate Convex for Startups program.
         Linking back to Convex is encouraged but not required.
     how_to_apply: >-
       Apply at convex.dev/open-source-program/apply; applications reviewed
       on a rolling basis with a response within 60 days.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: "manual: program page live, states free Convex Pro for one team for actively maintained fully open source projects"

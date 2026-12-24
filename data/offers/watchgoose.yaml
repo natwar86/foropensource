@@ -12,8 +12,6 @@ offers:
       scheduled AI agents and community services. Grants have no scheduled
       end while the project stays eligible.
     eligibility:
-      osi_license_required: true
-      public_repo_required: true
       applies_to: project
       notes: >-
         Good fits are public repositories under an OSI-approved license,
@@ -27,7 +25,7 @@ offers:
       Applications are reviewed by hand.
     renewal: Eligibility is reviewed once a year; no renewal or new code needed.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
       manual: watchgoose.com/open-source live 2026-12-15; offer, eligibility
       and email application read from the vendor's page. Found via discovery

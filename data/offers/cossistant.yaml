@@ -12,7 +12,6 @@ offers:
       post opportunity, and integration/customization help from the team.
     eligibility:
       active_development_required: true
-      non_commercial_only: true
       public_repo_required: true
       applies_to: project
       notes: >-
@@ -21,5 +20,5 @@ offers:
         branding in the widget and display a linked OSS badge in the README.
     how_to_apply: Apply via the "Join the OSS friends Program" button on the page.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: "manual: cossistant.com/open-source-program live, states free Pro plan for 100+ star non-profitable OSS projects"

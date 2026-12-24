@@ -32,7 +32,7 @@ offers:
     status: active
     last_verified: "2026-12-24"
     verification_source: >-
-      manual: read 2026-12-24. Program page and request form in a browser.
+      manual: read 2026-12-24. Program page and request form in a browser. Confirmed elsewhere: the request form at jetbrains.com/shop/eform/opensource limits these licenses to non-commercial open source development by active contributors.
       The 3-month age rule and the ban on paid sponsorship are no longer
       on the page.
   - product: TeamCity (Open Source license)
