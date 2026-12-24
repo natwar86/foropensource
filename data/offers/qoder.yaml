@@ -1,0 +1,28 @@
+company: Qoder
+website: https://qoder.com
+categories:
+- ai-ml
+- ide-tools
+offers:
+- product: Qoder Developer Pass
+  offer_url: https://qoder.com/open-source-activity
+  verify_anchor:
+  - Open source contributors get a free month of Ultra
+  what_you_get: One free month of the Ultra plan of the Qoder AI coding tool, with 20,000
+    credits, listed as a $200 value.
+  eligibility:
+    active_development_required: true
+    applies_to: contributors
+    notes: 'Needs a GitHub account at least 2 years old with public activity in the last 90
+      days, plus one of: 1,000+ stars on repos you maintain, 100+ dependent repos, 50K+ monthly
+      downloads, 20+ merged external PRs a year, 10+ outside contributors a year, or core
+      membership of a foundation or language project. Active maintainers below these numbers
+      may still apply.'
+  how_to_apply: Apply on the offer page with your GitHub profile, Qoder account email and
+    key projects. Review takes 5 to 7 business days.
+  renewal: One-time pass. Existing personal subscribers get a credit pack valid for 3 months
+    instead.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: qoder.com/open-source-activity live 2026-12-24; offer read
+    from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

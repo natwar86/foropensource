@@ -1,0 +1,20 @@
+company: AppMaster
+website: https://appmaster.io
+categories:
+- other
+offers:
+- product: AppMaster for open source communities
+  offer_url: https://appmaster.io/industries/open-source
+  verify_anchor:
+  - We offer a free plan for open source communities
+  what_you_get: A free plan for the AppMaster no-code app builder with unlimited users and
+    projects.
+  eligibility:
+    non_commercial_only: true
+    applies_to: project
+    notes: For open source, non-commercial applications that serve the community.
+  how_to_apply: Start from 'Try now' on the offer page.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: appmaster.io/industries/open-source live 2026-12-24; offer
+    read from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

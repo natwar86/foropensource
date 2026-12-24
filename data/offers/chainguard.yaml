@@ -1,0 +1,29 @@
+company: Chainguard
+website: https://www.chainguard.dev
+categories:
+- security
+- ci-cd
+offers:
+- product: Chainguard for Open Source Maintainers
+  offer_url: https://www.chainguard.dev/chainguard-for-maintainers
+  verify_anchor:
+  - Chainguard is offering non-commercial projects free access
+  - Get started on the Chainguard Team plan for free
+  what_you_get: 'The Chainguard Team plan free for 12 months: five hardened container images
+    of your choice, one million library pulls, and 1,000 vCPU-hours each of CI runners and
+    sandbox compute per month, with unlimited members.'
+  eligibility:
+    osi_license_required: true
+    active_development_required: true
+    non_commercial_only: true
+    public_repo_required: true
+    applies_to: project
+    notes: The applicant must be a maintainer or core committer. Donations and sponsorships
+      are fine; selling services or paid tiers is not. Government projects are excluded. Artifacts
+      may not be redistributed. No support is included.
+  how_to_apply: Apply from the program page through an organization account for the project.
+  renewal: The free plan lasts 12 months from redemption.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: www.chainguard.dev/chainguard-for-maintainers live 2026-12-24;
+    offer read from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

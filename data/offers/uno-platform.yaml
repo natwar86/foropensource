@@ -1,0 +1,20 @@
+company: Uno Platform
+website: https://platform.uno
+categories:
+- ide-tools
+offers:
+- product: Uno Platform Studio Pro for maintainers
+  offer_url: https://platform.uno/pricing
+  verify_anchor:
+  - teachers and open-source maintainers get Pro free
+  - primary open-source maintainers are eligible to receive a license
+  what_you_get: A free license for Uno Platform Studio Pro, the paid visual design and productivity
+    tools for the cross-platform .NET framework.
+  eligibility:
+    applies_to: maintainer
+    notes: For primary maintainers of an open source project.
+  how_to_apply: Email info@platform.uno with a link to your project and your maintainer username.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: platform.uno/pricing live 2026-12-24; offer read from the
+    vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

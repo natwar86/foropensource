@@ -1,0 +1,21 @@
+company: Cline
+website: https://cline.bot
+categories:
+- ai-ml
+- ide-tools
+offers:
+- product: Cline Open Source Grant
+  offer_url: https://cline.bot/blog/5m-installs-1m-open-source-grant-program
+  verify_anchor:
+  - committing $1 million dollars in Cline credits to fund open source projects
+  what_you_get: A share of $1 million in credits for the Cline AI coding agent. The amount
+    is set for each project and team.
+  eligibility:
+    applies_to: project
+    notes: Announced in January 2026. The form asks for the project link, stars, license and
+      estimated monthly API costs. No closing date is stated.
+  how_to_apply: Fill in the form at cline.bot/oss-grant. It was open on 2026-12-24.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: cline.bot/blog/5m-installs-1m-open-source-grant-program live
+    2026-12-24; offer read from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

@@ -2,25 +2,26 @@ company: Neon
 website: https://neon.com
 categories: [database]
 offers:
-  - product: Neon Open Source Program (Postgres platform credits)
+  - product: Neon Open Source Program
     offer_url: https://neon.com/programs/open-source
     verify_anchor:
-      - "Open Source Program"
+      - "a year to open source maintainers, paid through GitHub Sponsors"
     what_you_get: >-
-      Up to $5,000 per year in Neon platform credits for open source
-      projects that use Postgres, plus $20 per referred customer (unlimited)
-      and promotional support (blog features, social media, case studies,
-      co-marketing).
+      A payment through GitHub Sponsors, one-time or monthly over a six-month
+      term, plus Neon Postgres credits, an extended Free plan and AI Gateway
+      credits. Neon sets the amount for each project.
     eligibility:
       osi_license_required: true
+      active_development_required: true
+      public_repo_required: true
       applies_to: project
       notes: >-
-        Software must be open source under a recognized license and
-        self-hostable, must use Postgres as a component or extension, and
-        must document how users can integrate it with Neon. Existing Neon
-        usage not required, but integrated projects get priority.
-    how_to_apply: Application form on the program page; response typically within 1-3 business days.
-    renewal: Credits are granted annually (up to $5,000/year).
+        The organization or a maintainer needs an active GitHub Sponsors
+        profile. The project does not have to use Neon or Postgres. Commercial
+        open source is eligible if developers can self-host it. A Neon badge in
+        the README or docs is required for the term.
+    how_to_apply: Fill in the application form on the program page.
+    renewal: Six-month term. It does not renew automatically, but you can apply again.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: neon.com/programs/open-source live, states up to $5,000 yearly credits for Postgres-based OSS projects"
+    last_verified: "2026-12-24"
+    verification_source: "manual: neon.com/programs/open-source live 2026-12-24; terms rewritten from the vendor's page, which replaced the earlier $5,000 yearly credits offer"

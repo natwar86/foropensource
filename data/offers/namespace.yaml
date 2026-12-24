@@ -1,0 +1,20 @@
+company: Namespace
+website: https://namespace.so
+categories:
+- ci-cd
+offers:
+- product: Namespace for Open Source
+  offer_url: https://namespace.so/opensource
+  verify_anchor:
+  - We sponsor the compute, caching, and observability
+  what_you_get: Sponsored GitHub Actions runners on Linux, macOS and Windows, with caching
+    and observability, plus a shared Slack channel with the engineers. The page states no
+    usage limit.
+  eligibility:
+    applies_to: project
+    notes: The page states no license, size or activity rule.
+  how_to_apply: Use 'Apply' on the offer page and say what you want to fix in your CI.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: namespace.so/opensource live 2026-12-24; offer read from the
+    vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

@@ -1,0 +1,22 @@
+company: GMO Flatt Security
+website: https://flatt.tech
+categories:
+- security
+- ai-ml
+offers:
+- product: Takumi for OSS
+  offer_url: https://flatt.tech/en/takumi/oss/
+  verify_anchor:
+  - We can only support a limited number of projects
+  what_you_get: Free use of Takumi, an AI code auditor that finds vulnerabilities through
+    static and dynamic analysis. The comparable Team plan is listed at $500 a month.
+  eligibility:
+    applies_to: project
+    notes: A Takumi badge in README.md is required. Places are limited, and projects with
+      supply chain security impact get priority.
+  how_to_apply: Use 'Apply Your OSS' on the offer page. Applications are judged on the project's
+    docs.
+  status: active
+  last_verified: "2026-12-24"
+  verification_source: 'manual: flatt.tech/en/takumi/oss/ live 2026-12-24; offer read from
+    the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'
