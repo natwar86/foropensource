@@ -23,6 +23,10 @@ offers:
         commercial entities or paid contributors, and not sell services or
         paid versions.
     how_to_apply: Web form on the offer page with name, email, project details, license, project age, and your role.
+    renewal: >-
+      Valid for 1 year; must be renewed.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: opensource page live, states free plan with 1 GB storage and Build/Symbols services for qualifying OSS projects"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page states 1 GB storage, Build and Symbols
+      services, and a 1-year subscription that must be renewed.

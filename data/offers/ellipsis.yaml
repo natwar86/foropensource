@@ -2,21 +2,25 @@ company: Ellipsis
 website: https://www.ellipsis.dev
 categories: [ai-ml, ide-tools]
 offers:
-  - product: Ellipsis AI code review (free for public repos)
+  - product: Ellipsis (free usage for open source, case by case)
     offer_url: https://www.ellipsis.dev/pricing
     verify_anchor:
-      - "free for open source"
+      - "Is it free for open source"
     what_you_get: >-
-      Ellipsis automated AI code review on GitHub pull requests, completely
-      free for public GitHub repositories with no stated usage limits
-      (private repos instead get a $10/month free usage tier then
-      usage-based billing).
+      Free Ellipsis usage for open source maintainers, decided case by
+      case. Ellipsis runs AI agents for code review and development. The
+      page states no amount. Public repositories are no longer free
+      automatically.
     eligibility:
-      public_repo_required: true
-      applies_to: project
+      applies_to: maintainer
+      notes: >-
+        For maintainers of open source projects. Decided case by case;
+        no criteria published.
     how_to_apply: >-
-      No application; install the Ellipsis GitHub app - free access is
-      granted automatically based on the repository being public.
+      Email team@ellipsis.dev.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: pricing page live, states public GitHub repositories are free"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Pricing FAQ in a browser: "We support open
+      source projects case by case. If you maintain one, email
+      team@ellipsis.dev and we can set you up with free usage."

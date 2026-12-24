@@ -2,17 +2,16 @@ company: TestMu AI (formerly LambdaTest)
 website: https://www.testmuai.com
 categories: [testing]
 offers:
-  - product: Cross-browser and mobile testing platform (Open Source Program)
+  - product: TestMu AI (formerly LambdaTest) Open Source Program
     offer_url: https://www.testmuai.com/open-source/
     verify_anchor:
       - "Free Open Source Program"
+      - "Get free licenses to test your open-source projects"
     what_you_get: >-
-      Free licenses to test open-source projects across 5,000+ browsers
-      and devices, access to the test orchestration platform with built-in
-      CI and analytics, plus mentorship, promotion, and optional financial
-      sponsorship (a $250,000 open source grants pool). Program materials
-      also mention 10 HyperExecute parallel sessions and full Test-at-Scale
-      access for OSS projects.
+      Free licenses to test open source projects across 3,000+ browsers
+      and 50,000+ real devices, plus technical guidance and promotion. A
+      separate $250,000 grant pool supports open source projects that
+      build tools for QA and testing.
     eligibility:
       osi_license_required: true
       active_development_required: true
@@ -26,5 +25,7 @@ offers:
       Fill out the application form on the open-source page with project
       details and repository URL; questions to support@testmuai.com.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: lambdatest.com/open-source-cross-browser-testing 301s to testmuai.com; testmuai.com/open-source/ live, free licenses for OSS projects"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. LambdaTest is now TestMu AI. The 10
+      HyperExecute sessions we listed are no longer on the page.

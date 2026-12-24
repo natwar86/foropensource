@@ -8,8 +8,7 @@ offers:
       - "Open Source program"
     what_you_get: >-
       Free unlimited testing on desktop and mobile with Live, Automate, and
-      Percy for 5 users and 5 parallel tests, across 3,000+ browsers and real
-      devices; membership lasts for the duration of the project.
+      Percy for 5 users and 5 parallel tests, across 3,500+ browsers and devices; membership lasts for the duration of the project.
     eligibility:
       applies_to: project
       notes: For open source projects; a project URL is required when applying.
@@ -17,5 +16,7 @@ offers:
       Sign up (or sign in) via the open source program page and provide the
       project URL during registration.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: open-source page live, unlimited Live/Automate/Percy testing free for OSS projects, 5 users / 5 parallels"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page states unlimited Live, Automate and
+      Percy, 5 users, 5 parallels, lifetime access.

@@ -5,11 +5,12 @@ offers:
   - product: Vercel Open Source Program
     offer_url: https://vercel.com/open-source-program
     verify_anchor:
-      - "Open Source Program"
+      - "Vercel platform credits over 3 years"
     what_you_get: >-
-      $3,600 in Vercel platform credits distributed over 12 months, an OSS
-      Starter Pack with credits from third-party services, and priority
-      community support from Vercel. Projects graduate after 12 months.
+      Applications are currently closed. Selected projects get $3,600 in
+      Vercel platform credits over 3 years, an OSS Starter Pack with
+      credits from third-party services, and priority community support
+      from Vercel.
     eligibility:
       active_development_required: true
       applies_to: project
@@ -18,8 +19,14 @@ offers:
         measurable impact or growth potential, adopt a Code of Conduct, and use
         credits solely for the open source project. Projects at any stage
         welcome.
-    how_to_apply: Apply via the program page; cohort-based — applications were closed as of July 2026, reopening in August.
-    renewal: 12-month program; projects graduate after 12 months to make room for new applicants.
+    how_to_apply: >-
+      Applications are closed as of December 2026. The program takes
+      projects in cohorts, so check the program page for the next opening.
+    renewal: >-
+      3-year program. Projects graduate after 3 years to make room for new
+      applicants.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: program page live, states $3,600 credits over 12 months for OSS projects; applications reopen August 2026"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Program page states $3,600 over 3 years
+      (was 12 months) and "Applications are currently closed".

@@ -27,9 +27,11 @@ offers:
         political or controversial purpose, including offensive security
         tooling, are not signed.
     how_to_apply: >-
-      Register the project through the application form on ossign.org. As of
-      September 2026 the site says new applications are suspended while a
-      backlog is processed and asks applicants to check back in a few weeks.
+      Register the project through the application form on ossign.org. As
+      of December 2026 the site still says applications are suspended
+      while a backlog is processed.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: ossign.org rendered 2026-09-07 (JS-only page); qualification criteria and the applications-suspended notice read from the page"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. ossign.org in a browser: free signing offer
+      live, applications still suspended.

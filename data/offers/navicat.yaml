@@ -27,5 +27,8 @@ offers:
       description, developer count) and contact info; reviewed within 2
       business days.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: navicat.com/en/store/open-source live 2026-12-12 in a browser. The verifier's SSLError comes from the server omitting its intermediate certificate, not from the offer."
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page read in a browser; all criteria match.
+      The verifier's SSLError comes from the server omitting its
+      intermediate certificate, not from the offer.

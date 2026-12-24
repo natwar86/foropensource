@@ -8,8 +8,7 @@ offers:
       - "Email Management for non-profits and open source projects"
     what_you_get: >-
       Helpmonks Hosted Edition (SaaS shared team inbox / email management)
-      free of charge for open source projects; nonprofits instead get a
-      discount of up to 30% on all plans.
+      free of charge for open source projects.
     eligibility:
       public_repo_required: true
       active_development_required: true
@@ -24,5 +23,7 @@ offers:
       account details and information about the project and its online
       presence.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: offer page live, states Hosted Edition free of charge for open source projects"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page states the Hosted Edition is free of
+      charge for eligible noncommercial open source projects.

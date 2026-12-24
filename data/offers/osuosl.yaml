@@ -5,37 +5,46 @@ offers:
   - product: Open source project hosting
     offer_url: https://osuosl.org/services/hosting/
     verify_anchor:
-      - "Managed and Unmanaged Hosting"
+      - "more than 300 open source projects"
     what_you_get: >-
-      Free managed and unmanaged hosting for open source projects (full
-      server, partial server, or colocation of project-owned hardware),
-      run by the lab that hosts the Linux kernel, Apache Software
-      Foundation, Drupal and 150+ other open source communities.
+      Free hosting for open source projects: virtual machines managed by
+      the lab or by you, CI/CD resources, FTP mirroring of releases, mail
+      relaying, mailing lists, websites, and colocation of hardware you
+      own. The lab hosts more than 300 projects and communities, including
+      Debian, Fedora, Gentoo, GNOME and Drupal.
     eligibility:
       osi_license_required: true
+      active_development_required: true
       applies_to: project
       notes: >-
-        Project must follow an open development model and be freely
-        available under an OSI-approved license; see OSUOSL Hosting Policy.
+        Projects need an OSI-approved license and an open development
+        model. The lab looks for projects with a significant positive
+        impact, an active community, and needs beyond what free hosting
+        services offer.
     how_to_apply: >-
       Fill out the Hosting Request form on osuosl.org; the lab responds
       within a few days.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: osuosl.org/services/hosting/ live; states managed/unmanaged hosting for projects under OSI-approved licenses with open development model"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Hosting page rewritten; services and
+      criteria read from it.
   - product: AArch64 and OpenPOWER development hosting
     offer_url: https://osuosl.org/services/
     verify_anchor:
-      - "150 other leading open source communities"
+      - "making AArch64 virtual machines available to the open source community"
     what_you_get: >-
-      Free access to ARM (AArch64) and POWER (PowerLinux/OpenPOWER) servers
-      for functional development and CI/testing of open source software on
-      those architectures (not for performance testing).
+      Free AArch64 (Ampere) and POWER9/POWER10 virtual machines for open
+      source projects, for functional development and testing. The POWER
+      machines also cover continuous integration. Not for performance
+      testing.
     eligibility:
       osi_license_required: true
       applies_to: project
       notes: Systems intended for functional development and testing only.
     how_to_apply: Request via the hosting request process on osuosl.org.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: osuosl.org/services/ live; lists AARCH64 and PowerLinux/OpenPOWER development hosting for open source communities"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Services page describes AArch64 and
+      OpenPOWER virtual machines.

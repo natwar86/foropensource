@@ -12,14 +12,18 @@ offers:
       software engineering agents. Successor to the former "Gitpod for Open
       Source" free plan after the Gitpod-to-Ona rebrand.
     eligibility:
+      active_development_required: true
       applies_to: maintainer
       notes: >-
-        Open to maintainers and contributors of open source projects; detailed
-        criteria not published on the announcement, decided at application review.
-    how_to_apply: Apply via the signup form at ona.com/open-source.
+        Maintainer or core contributor of at least one active,
+        well-established open source project. The credit amount depends
+        on the degree of your open source contributions.
+    how_to_apply: >-
+      Apply through the form at ona.com/open-source with your GitHub
+      profile and repositories. Most applications are processed within a
+      few days.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
-      manual: old gitpod.io/for/opensource 308-redirects to ona.com (404); program
-      relaunched as "Ona for Open Source" per ona.com/stories/ona-for-open-source
-      and dev.to coverage (Feb 2026), $200/month free credits.
+      manual: read 2026-12-24. Page states up to $200 in monthly credits
+      and the eligibility rule. Ona is now part of OpenAI.

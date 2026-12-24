@@ -10,8 +10,7 @@ offers:
       - "Send an email to support@phare.io"
     what_you_get: >-
       Full access to core Phare monitoring features with generous quotas
-      tailored to project size: 30-second uptime checks from European edge
-      locations, SSL/TLS certificate monitoring, alerts via Discord, Slack,
+      tailored to project size: 30-second uptime checks from 12 monitoring regions, SSL/TLS certificate monitoring, alerts via Discord, Slack,
       Telegram, email and webhooks, incident management, branded status pages
       on custom domains with automatic SSL, maintenance windows, and unlimited
       team members and projects. SMS alerts are generally excluded.
@@ -30,8 +29,7 @@ offers:
       usually reviewed within 24 hours; existing accounts are upgraded
       directly.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
-      manual: official Phare for Good open-source page checked 2026-12-14;
-      eligibility, included features, email application, quota scaling and
-      SMS caveat confirmed.
+      manual: read 2026-12-24. Page states 12 monitoring regions;
+      eligibility and email application unchanged.

@@ -7,7 +7,7 @@ offers:
     verify_anchor:
       - "get free access to Bump.sh Pro plan"
     what_you_get: >-
-      Free access to the Bump.sh Pro plan (listed at $250/month) for open
+      Free access to the Bump.sh Pro plan (listed at $120/month) for open
       source projects — hosted API documentation and changelogs for
       OpenAPI/AsyncAPI definitions.
     eligibility:
@@ -15,5 +15,7 @@ offers:
       notes: Project must be submitted for approval; page states only "Submit your project and get free access to Bump.sh Pro plan. We love open source."
     how_to_apply: Email hello@bump.sh with your open source project details (link on the pricing page).
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: pricing page live, states 'Submit your project and get free access to Bump.sh Pro plan. We love open source.'"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Pricing page lists Pro at $120/month and
+      still offers it free to open source projects.

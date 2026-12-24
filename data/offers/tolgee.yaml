@@ -2,22 +2,22 @@ company: Tolgee
 website: https://tolgee.io
 categories: [other]
 offers:
-  - product: Tolgee Cloud Business plan for open source
+  - product: Tolgee Cloud Optimise plan for open source
     offer_url: https://tolgee.io/blog/free-software-localization
     verify_anchor:
-      - "Free for open-source projects"
+      - "Optimise plan is free for open-source, non-commercial projects"
     what_you_get: >-
-      Tolgee Cloud Business plan free for open source projects (localization/
-      translation management platform); paid-tier features at no cost, granted
-      on request. Self-hosting the open source Tolgee platform is also free.
+      The Tolgee Cloud Optimise plan free for open source projects (listed
+      at €139/month, billed annually), for localization and translation
+      management. Self-hosting Tolgee is also free, with up to 10 seats.
     eligibility:
+      non_commercial_only: true
       applies_to: project
       notes: >-
-        Project must be open source software that can be freely used, changed,
-        and shared (in modified or unmodified form) by anyone.
+        Open source, non-commercial projects.
     how_to_apply: Email info@tolgee.io or DM the team in the Tolgee Slack community.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
-      manual: Tolgee blog post live, states "Business plan is free for all
-      open-source projects", apply by email/Slack; not listed on pricing page.
+      manual: read 2026-12-24. Tolgee page names the Optimise plan and
+      non-commercial projects (was Business, all projects).

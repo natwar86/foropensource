@@ -5,22 +5,22 @@ offers:
   - product: Upstash Open Source Program (monthly credits)
     offer_url: https://upstash.com/open-source
     verify_anchor:
-      - "Open-Source Program"
+      - "Monthly credit grant"
     what_you_get: >-
-      $1,000 monthly credit grant covering all Upstash costs (Redis, QStash,
-      etc.), direct technical/integration support with Pro-level priority,
-      and co-marketing (technical articles, backlinks).
+      Applications are currently closed. Accepted projects get a $1,000
+      monthly credit grant for any Upstash product, direct technical help,
+      priority support and co-marketing.
     eligibility:
-      public_repo_required: true
       applies_to: project
       notes: >-
-        For open source projects building on Upstash; no further formal
-        criteria published. Application form notes it is open until
-        September 29th, so availability may be time-windowed.
+        For open source projects building on Upstash. The page publishes
+        no further criteria.
     how_to_apply: >-
-      Application form on the page (name, Twitter/X username, GitHub repo
-      link); reviewed on a rolling basis.
+      Applications are closed as of December 2026. Upstash says to follow
+      them for news of future openings.
     renewal: Credit grant is monthly.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: upstash.com/open-source live, states $1,000 monthly credit grant for OSS projects"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Program page in a browser: "The open-source
+      program is currently closed and not accepting new applications."

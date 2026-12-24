@@ -5,20 +5,24 @@ offers:
   - product: Socket supply chain security (free for open source)
     offer_url: https://socket.dev/pricing
     verify_anchor:
-      - "free to use for open-source"
+      - "free Business plan upgrade for your public open-source project"
     what_you_get: >-
-      Socket is "free to use for open-source" — the Free plan covers unlimited
-      developers and repos, 1,000 scans per month, detection of 70+ risk
-      types, and automatic blocking of malicious dependencies. Qualifying open
-      source organizations can additionally request a complimentary Team
-      account.
+      Public open source projects under an OSI-approved license can ask
+      for a free upgrade to the Business plan. The standard Free plan
+      gives 1,000 scans a month, detection of 70+ risk types and automatic
+      blocking of malicious dependencies.
     eligibility:
+      osi_license_required: true
       public_repo_required: true
       applies_to: project
+      notes: >-
+        The OSI license rule applies to the Business upgrade. Anyone can
+        use the Free plan.
     how_to_apply: >-
-      Install Socket on your open source repos using the Free plan; for a
-      complimentary Team account for open source work, contact Socket via
-      their contact form.
+      Install Socket on your repositories with the Free plan. Then use the
+      contact form to ask for the Business upgrade.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: pricing page live, FAQ states 'Socket is and will always be free to use for open-source' with complimentary Team accounts on request"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Pricing FAQ offers a free Business plan
+      upgrade (was Team).

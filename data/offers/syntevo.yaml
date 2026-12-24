@@ -5,19 +5,24 @@ offers:
   - product: SmartGit (non-commercial license)
     offer_url: https://www.smartgit.dev/purchase/
     verify_anchor:
-      - "used free of charge by open-source developers"
+      - "majority of their work on qualifying open-source projects"
     what_you_get: >-
-      Free SmartGit license (Git GUI client for Windows, macOS, Linux) for
-      open-source developers, offered under syntevo's non-commercial license
-      program (also covering students and public academic/charitable staff).
+      Free SmartGit license with the full feature set (Git GUI client for
+      Windows, macOS and Linux) for developers who mainly work on open
+      source.
     eligibility:
       non_commercial_only: true
       applies_to: maintainer
       notes: >-
-        Open-source developers are an explicitly named eligible group;
-        program is shared with students and employees of public academic and
-        charitable institutions.
-    how_to_apply: Request a complimentary license via the registration form at syntevo.com/register-non-commercial/.
+        Developers who spend the majority of their work on qualifying
+        open source projects. Registration and verification of the use
+        case are required. Employees of some public charitable
+        organizations also qualify.
+    how_to_apply: >-
+      Apply through the Open Source & Charities registration link on the
+      purchase page.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: smartgit.dev/purchase live, states free licenses for 'open-source developers' via non-commercial registration form"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Purchase page now asks for the majority of
+      your work on qualifying open source projects, with verification.

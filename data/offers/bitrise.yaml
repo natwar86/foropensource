@@ -14,8 +14,8 @@ offers:
     eligibility:
       public_repo_required: true
       applies_to: project
-      notes: App must be added as "public" with an https:// repo URL; benefits attach to the project automatically.
+      notes: App must be added as "public" with an https:// repo URL; benefits attach to the project automatically. The limits come from a 2018 announcement; the current pricing page lists a longer build timeout, so check it first.
     how_to_apply: Log in to Bitrise, "Add new app", choose the "public" option, and connect the repo via HTTPS URL.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: "manual: Bitrise blog offer page live, details free Developer Plan features for public OSS projects"

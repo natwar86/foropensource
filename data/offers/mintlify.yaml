@@ -5,11 +5,11 @@ offers:
   - product: Mintlify Pro (OSS Program)
     offer_url: https://www.mintlify.com/oss-program
     verify_anchor:
-      - "supporting non-commercial open source projects"
+      - "Non-commercial open source projects get Mintlify Pro free"
     what_you_get: >-
       Mintlify Pro plan free forever for qualifying open source projects:
-      hosted docs with custom domain and branding, advanced analytics, and
-      interactive API playground with live testing (Pro normally $250/month).
+      hosted docs with custom domain and branding, advanced analytics,
+      interactive API playground and AI workflows.
     eligibility:
       osi_license_required: true
       non_commercial_only: true
@@ -20,5 +20,8 @@ offers:
         owned or primarily maintained by a for-profit company.
     how_to_apply: Application form (Typeform) linked from the OSS program page.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: mintlify.com/oss-program live, states 'Pro free forever' for non-commercial OSS-licensed projects"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Program page rewritten; free forever and
+      the three criteria are unchanged. The $250/month price is no longer
+      on it.

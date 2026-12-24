@@ -2,35 +2,43 @@ company: JetBrains
 website: https://www.jetbrains.com
 categories: [ide-tools, ci-cd, project-management]
 offers:
-  - product: All Products Pack (OSS development licenses)
+  - product: All Products Pack (open source licenses)
     offer_url: https://www.jetbrains.com/community/opensource/
     verify_anchor:
-      - "licenses for open source development"
+      - "complimentary All Products Pack subscriptions"
     what_you_get: >-
-      Free licenses for the full JetBrains product lineup (IntelliJ IDEA
-      Ultimate, PyCharm, WebStorm, etc.) for a project's core contributors,
-      for use on the open source project.
+      Free All Products Pack subscriptions (all JetBrains IDEs) for
+      maintainers and active contributors of established open source
+      projects. Smaller projects do not need to apply: JetBrains IDEs are
+      free for non-commercial open source work.
     eligibility:
-      osi_license_required: true
-      min_project_age_months: 3
       active_development_required: true
       non_commercial_only: true
       public_repo_required: true
       applies_to: contributors
       notes: >-
-        Project may not offer paid sponsorship, receive commercial funding,
-        provide paid support/consulting/training, or distribute paid versions;
-        regular releases required; applicant must be a project lead or
-        regular committer.
-    how_to_apply: Application form on the offer page; project lead applies on behalf of contributors.
-    renewal: Annual re-application required.
+        For established projects with active development and a broad
+        impact on the developer community. JetBrains reviews each
+        application individually. The applicant must be a project lead
+        or core contributor. Licenses go only to active contributors
+        with regular code commits, for non-commercial open source work.
+    how_to_apply: >-
+      Fill in the form at jetbrains.com/shop/eform/opensource with the
+      repository and license URLs. For the free non-commercial IDEs, just
+      download the IDE.
+    renewal: >-
+      The page does not state a term. The form has an option for projects
+      that already hold licenses.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: program page live ('Licenses for Open Source Development'); eligibility terms confirmed from program text"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Program page and request form in a browser.
+      The 3-month age rule and the ban on paid sponsorship are no longer
+      on the page.
   - product: TeamCity (Open Source license)
-    offer_url: https://www.jetbrains.com/community/opensource/
+    offer_url: https://www.jetbrains.com/teamcity/buy/
     verify_anchor:
-      - "licenses for open source development"
+      - "TeamCity is free for open-source projects"
     what_you_get: >-
       Free TeamCity Professional Server open source license: unlimited
       servers with up to 100 build configurations per server and 3 build
@@ -45,33 +53,40 @@ offers:
         meeting the Open Source Definition; licensee must be an open source
         development group.
     how_to_apply: >-
-      Request via the JetBrains open source program page (team tool licenses,
-      including TeamCity, are requested alongside All Products Pack
-      subscriptions).
+      Use the open source request form at
+      jetbrains.com/shop/eform/opensource. Name TeamCity in the project
+      description field.
     renewal: 1-year license; free renewal on written request 30 days before expiration.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: TeamCity Open Source License Agreement live at jetbrains.com/legal/docs/teamcity/license_opensource/ (v10.3); OSS program lists TeamCity among team tools offered"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. TeamCity pricing FAQ states it is free for
+      open source projects; the request form covers full versions of team
+      tools. Limits come from the TeamCity Open Source License Agreement
+      (v10.3).
   - product: YouTrack (OSS team license)
-    offer_url: https://www.jetbrains.com/community/opensource/
+    offer_url: https://www.jetbrains.com/shop/eform/opensource
     verify_anchor:
-      - "licenses for open source development"
+      - "free All Products Pack and Team Tools licenses"
     what_you_get: >-
-      Free YouTrack issue tracking license for the open source team,
-      requested through the JetBrains open source program (program covers
-      team tools including YouTrack and TeamCity).
+      Free YouTrack issue tracking license for the open source team, on
+      request. JetBrains suggests its free version first, and the form
+      takes requests for the full version.
     eligibility:
-      osi_license_required: true
-      min_project_age_months: 3
       active_development_required: true
       non_commercial_only: true
+      public_repo_required: true
       applies_to: project
       notes: >-
-        Same program terms as All Products Pack: no paid sponsorship,
-        commercial funding, paid support, or paid versions. Note YouTrack
-        also has a generic free tier for up to 10 users for anyone.
-    how_to_apply: Request team tool licenses via the open source program application form.
-    renewal: Annual re-application required.
+        The applicant must be a project lead or core contributor.
+        Licenses are only for non-commercial open source development by
+        active contributors.
+    how_to_apply: >-
+      Use the open source request form. Name YouTrack in the project
+      description field.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: OSS program text states core contributors may request licenses for team tools (YouTrack, TeamCity) in addition to All Products Pack"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Request form in a browser offers "free All
+      Products Pack and Team Tools licenses" and names YouTrack among the
+      team tools.

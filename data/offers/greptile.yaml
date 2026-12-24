@@ -5,19 +5,26 @@ offers:
   - product: Greptile AI Code Review (Open Source Program)
     offer_url: https://www.greptile.com/open-source
     verify_anchor:
-      - "Open Source Program"
+      - "at least 50 stars and an OSI-approved license can qualify"
     what_you_get: >-
-      Greptile's codebase-aware AI code review on pull requests, free (100%
-      off) for qualifying open source projects.
+      Free access to all Greptile features for qualifying repositories: AI
+      code reviews on pull requests, Plus and Apex reviews, and TREX
+      runtime testing.
     eligibility:
+      osi_license_required: true
       non_commercial_only: true
+      public_repo_required: true
       applies_to: project
       notes: >-
-        Non-commercial projects with MIT or Apache licenses are eligible,
-        per the program page.
+        Public GitHub or GitLab repository with at least 50 stars and an
+        OSI-approved license. It must be a community project that is not
+        part of a commercial product.
     how_to_apply: >-
-      Sign up via the open source program page (greptile.com/open-source);
-      no separate application form is published.
+      Submit the repository URL through the open source application on the
+      page. A repository owner or admin who can install apps must complete
+      it.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: open-source program page live, states 'Get Greptile free for your open source project', MIT/Apache non-commercial eligibility"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Program page FAQ states the 50-star
+      minimum, any OSI license, and all features included.

@@ -2,17 +2,25 @@ company: Pullfrog
 website: https://pullfrog.com
 categories: [ai-ml, ide-tools]
 offers:
-  - product: Pullfrog for OSS (model costs covered)
+  - product: Pullfrog for OSS (free on public repositories)
     offer_url: https://pullfrog.com/for-oss
+    verify_anchor:
+      - "Pullfrog is free on every public repository"
     what_you_get: >-
-      Pullfrog covers AI model costs for qualifying open source projects,
-      providing unlimited Kimi K2 usage at no cost for its GitHub coding
-      agent.
+      Pullfrog, a GitHub coding agent, is free on every public repository.
+      For projects with over 1,000 stars Pullfrog also pays for the AI
+      model: unlimited runs on MiniMax Flash, DeepSeek Flash or GPT Luna.
     eligibility:
       public_repo_required: true
       applies_to: project
-      notes: Repository must have over 1,000 GitHub stars.
-    how_to_apply: Apply via the link on the page, or contact support@pullfrog.com.
+      notes: >-
+        Any public repository can use Pullfrog free. The paid-for model
+        needs over 1,000 GitHub stars.
+    how_to_apply: >-
+      Run "npx pullfrog init" to start. For the paid-for model, apply
+      through the link on the page.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: pullfrog.com/for-oss live, states unlimited Kimi K2 usage for repos with 1,000+ stars"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page states free on every public repository
+      and names the models covered (was Kimi K2).

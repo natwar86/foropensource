@@ -2,14 +2,13 @@ company: Mockoon
 website: https://mockoon.com
 categories: [testing]
 offers:
-  - product: Mockoon Cloud for Open Source (free cloud account)
+  - product: Mockoon Pro for Open Source
     offer_url: https://mockoon.com/mockoon-cloud-open-source/
     verify_anchor:
-      - "free Mockoon Cloud accounts to eligible open-source projects"
+      - "free Mockoon Pro accounts to eligible open-source projects"
     what_you_get: >-
-      A free Mockoon Cloud account for the project: Mockoon's paid tier for
-      syncing mock API definitions across a team and deploying them to the
-      cloud.
+      A free Mockoon Pro account for the project. Pro is Mockoon's paid
+      tier for teams that work on mock APIs.
     eligibility:
       osi_license_required: true
       active_development_required: true
@@ -24,5 +23,7 @@ offers:
       Fill in the form on the offer page (name, email, project link and a
       message); Mockoon reviews the request and replies by email.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: mockoon.com/mockoon-cloud-open-source/ live 2026-09-07; eligibility text and request form read from the page"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page now offers Mockoon Pro accounts (was
+      Mockoon Cloud); eligibility unchanged.

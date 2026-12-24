@@ -5,16 +5,21 @@ offers:
   - product: Sourcery AI code review (Open Source plan)
     offer_url: https://sourcery.ai/pricing
     verify_anchor:
-      - "Free Pro for open source repos"
+      - "lines reviewed a month on public repos"
     what_you_get: >-
-      Pro features free for open source repositories, plus limited security
-      scans for up to 3 repos run biweekly (paid Team plans have 200+ repos
-      with daily scans).
+      Free AI code review on public repositories, up to 10,000 reviewed
+      lines a month. Usage resets each calendar month. New installs start
+      with a 14-day trial of the paid Team plan.
     eligibility:
       public_repo_required: true
       applies_to: project
-      notes: Works right away on projects in a public repo on GitHub, GitLab, etc.
-    how_to_apply: Sign up via the open source plan link on the pricing page; works automatically for public repos.
+      notes: >-
+        Works on public repositories on GitHub or GitLab.
+    how_to_apply: >-
+      Install Sourcery on your public GitHub or GitLab repositories. No
+      separate application.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: pricing page live, dedicated Open Source tier with Pro for open source repos and biweekly security scans for 3 repos"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Open Source plan is now 10,000 reviewed
+      lines a month (was Pro features plus scans of 3 repos).

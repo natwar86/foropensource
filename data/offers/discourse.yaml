@@ -2,28 +2,27 @@ company: Discourse
 website: https://www.discourse.org
 categories: [communication]
 offers:
-  - product: Discourse hosted forum (probono plan for open source)
+  - product: Discourse hosted forum (free hosting for open source)
     offer_url: https://www.discourse.org/open-source
     verify_anchor:
-      - "qualifying creators can apply for free hosting"
+      - "Open source projects and qualifying creators can apply for free hosting"
     what_you_get: >-
-      Free managed Discourse forum hosting on the probono plan: unlimited
-      members and chat, unlimited public and private categories, unlimited
-      tags, custom groups, email support, custom and community themes, custom
-      domain, API and webhook access, and 5 staff seats. Hosted on a
-      .discourse.group subdomain unless approved for a custom domain.
+      Free managed Discourse hosting for open source projects. The Apply
+      link currently leads to Discourse's general free plan: unlimited
+      members and chat, 2 staff seats and a free .discourse.group domain.
+      The page states no larger limits for open source.
     eligibility:
       applies_to: project
       notes: >-
-        Aimed at popular open source projects; application form asks for
-        project/repository link and contributor count (10+/100+/1000+/10000+).
-        Detailed criteria in the "Free Hosting for Open Source v2" blog post.
+        Open source projects and qualifying creators. The page publishes
+        no criteria. A 2018 announcement asked for 10+ contributors and
+        a clear need for discussions.
     how_to_apply: >-
-      Application form on the offer page (email, community name, project link,
-      description, contributor count, desired URL); agree to Discourse
-      Self-Serve Hosting Terms.
+      Use the Apply link on the open source page. Ask Discourse if you
+      need more than the free plan gives.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
-      manual: free.discourse.group redirects to discourse.org/free, page live,
-      describes free probono hosting plan for open source projects.
+      manual: read 2026-12-24. Open source page still invites
+      applications; its Apply link opens free.discourse.group. The 5 staff
+      seats and custom domain we listed are no longer stated.
