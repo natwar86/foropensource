@@ -37,7 +37,7 @@ offers:
       usage review.
     renewal: Current program page says credits last 12 months and renewal requires a new application and review; the October 6, 2026 announcement instead says credits renew automatically while the project remains eligible. Confirm the applicable rule with Vultr.
     status: active
-    last_verified: "2026-12-20"
+    last_verified: "2026-12-24"
     verification_source: >-
       manual: official Vultr Open Source Credits page checked 2026-12-20;
       grant tiers, eligibility, covered services, GPU exclusions, attribution
