@@ -14,8 +14,12 @@ offers:
       and StackStorm.
     eligibility:
       applies_to: project
-      notes: Must have an open source project; detailed criteria not published, granted on request. The program is described in a 2021 blog post, and packagecloud.io now says it has become Buildkite Package Registries, so ask support before you rely on it.
+      notes: Must have an open source project; detailed criteria not published, granted on request. The program is described in a 2021 blog post, and www.packagecloud.io now says it has become Buildkite Package Registries, so ask support before you rely on it.
     how_to_apply: Sign up for the free 14-day trial at packagecloud.io, then contact packagecloud support to request the Free for Open Source program.
     status: active
     last_verified: "2026-12-24"
-    verification_source: "manual: blog post (2021-11-17) describing Free for Open Source program live; pricing page confirms free plan exists but OSS program is by request"
+    verification_source: >-
+      manual: read 2026-12-24. The 2021 blog post still describes the
+      program. Confirmed elsewhere: the banner on www.packagecloud.io says
+      "Packagecloud is now Buildkite Package Registries", and
+      packagecloud.io/pricing gives the free plan limits.

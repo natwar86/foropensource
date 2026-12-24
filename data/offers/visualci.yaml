@@ -9,8 +9,7 @@ offers:
     what_you_get: >-
       1,000,000 VisualCI credits a month for open source projects, on the Free
       or the Team plan, for visual regression and snapshot testing of
-      screenshots, PDFs, JSON, HTML and text. One credit covers one snapshot
-      check. For scale, the Team plan is $29 a month for 1,000,000 credits.
+      screenshots, PDFs, JSON, HTML and text. A check costs 1 credit when nothing changed, and 5 to 20 when a page or screenshot changed or a PDF is drawn. For scale, the Team plan is $29 a month for 1,000,000 credits.
     eligibility:
       osi_license_required: true
       public_repo_required: true
@@ -23,8 +22,7 @@ offers:
       No application: VisualCI reads the licence when you link the
       repository and applies the credits automatically.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: >-
-      manual: visualci.com/pricing live 2026-12-15, section "Free for open
-      source" read from the vendor's page. Found via discovery sweep 2026-12
-      (private PR #40).
+      manual: read 2026-12-24. Pricing page: open source allowance and the
+      table of credit costs.

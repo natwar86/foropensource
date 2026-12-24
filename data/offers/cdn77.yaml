@@ -10,15 +10,15 @@ offers:
       Free CDN77 content delivery services for accepted open-source projects
       ("we offer our services for free to those who make the internet a
       better place"). Sponsored projects include Blender, GNOME, Let's
-      Encrypt, Fedora, Manjaro and 20+ others.
+      Encrypt, Fedora, Manjaro and others.
     eligibility:
       applies_to: project
       notes: >-
         Projects evaluated case-by-case on "added value, longevity, and
         relevance to our industry".
     how_to_apply: >-
-      Email juraj.kacaba@cdn77.com (Head of Client Implementations) describing
+      Email support@cdn77.com describing
       the project in detail, why it matters, and how CDN77 can support it.
     status: active
-    last_verified: "2026-12-21"
+    last_verified: "2026-12-24"
     verification_source: "manual: sponsorship page live, states free services for open-source projects with sponsor list"

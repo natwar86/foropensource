@@ -17,8 +17,7 @@ offers:
       applies_to: project
       notes: >-
         The organization or a maintainer needs an active GitHub Sponsors
-        profile. The project does not have to use Neon or Postgres. Commercial
-        open source is eligible if developers can self-host it. A Neon badge in
+        profile. The project does not have to use Neon or Postgres. Commercial open source is eligible if the project and its community are substantial, developers can self-host it, and the support goes to maintaining it. A Neon badge in
         the README or docs is required for the term.
     how_to_apply: Fill in the application form on the program page.
     renewal: Six-month term. It does not renew automatically, but you can apply again.

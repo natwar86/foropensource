@@ -13,7 +13,7 @@ offers:
       active_development_required: true
       applies_to: contributors
       notes: >-
-        Requires an established website, a released product, active community
+        For non-profit open source projects. Requires an established website, a released product, active community
         (recent forum activity), updated news section, and regular builds.
         Licenses may only be used for developing the specified open source
         project; a visible Oxygen XML link on the project site is required.
@@ -23,5 +23,8 @@ offers:
       responds.
     renewal: Licenses run 6 months, renewable up to ten per year.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: open_source_request_form.html live, up to ten 6-month Named User licenses/year for OSS project contributors"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Request page: "Non-profit open-source
+      projects with an established web site and a released product can
+      apply".

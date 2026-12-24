@@ -15,6 +15,9 @@ offers:
       applies_to: project
       notes: Limited to qualifying non-commercial open source (FOSS) projects; reviewed and approved case by case.
     how_to_apply: Create a free account, then email Stainless (address on pricing page) to request FOSS approval.
-    status: stale
-    last_verified: "2026-11-02"
-    verification_source: "manual: pricing page live, states Starter plan free for qualifying non-commercial FOSS projects"
+    status: discontinued
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. The pricing page now redirects to the May
+      18, 2026 announcement that Anthropic acquired Stainless; no Starter
+      plan.

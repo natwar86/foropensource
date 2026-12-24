@@ -13,7 +13,7 @@ offers:
     source projects. Demoshell runs live demos of self-hosted software in the visitor's
     browser; the tier includes a guided demo, a public demo link, rebuilds on each
     release, a website embed and analytics, with unlimited sessions under fair use.
-    The page states no duration.
+    The page shows a 30-day free trial for the paid tier and states no duration for the open source offer.
   eligibility:
     non_commercial_only: true
     applies_to: project
@@ -22,7 +22,7 @@ offers:
       is stated.
   how_to_apply: Request it through Demoshell support (the link in the pricing footnote).
   status: active
-  last_verified: "2026-12-21"
+  last_verified: "2026-12-24"
   verification_source: >-
     manual: demoshell.com live 2026-12-11; offer read from the vendor's page. Found
     via README sponsor mining run-2026-09-07-20k (PR #28).

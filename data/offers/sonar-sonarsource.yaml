@@ -33,7 +33,7 @@ offers:
       osi_license_required: true
       public_repo_required: true
       applies_to: project
-      notes: Public repository on GitHub or GitLab under an OSI-approved license.
+      notes: Public repository on GitHub or GitLab under an OSI-approved license. Not available to commercial projects.
     how_to_apply: Click Apply now in the Free for Open Source section of the Gitar
       pricing page.
     status: active

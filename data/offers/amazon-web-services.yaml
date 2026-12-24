@@ -17,15 +17,16 @@ offers:
       notes: >-
         Requires an active AWS account with valid payment method and no
         outstanding invoices. Preference for projects with maintainers from
-        multiple entities or owned by foundations/non-profits; projects
-        dominated by a single vendor or VC-funded are generally not eligible.
+        multiple entities or owned by foundations/non-profits; projects dominated by one vendor are less likely to be approved.
         Non-OSI-licensed projects in relevant domains encouraged to apply.
     how_to_apply: >-
       Complete the AWS Open Source Credits application form and email it to
-      awsopensourcecredits@amazon.com; applications reviewed monthly.
+      awsopen@amazon.com; applications reviewed monthly.
     renewal: Credits expire after one year; re-application needed for continued support.
     status: active
     last_verified: "2026-12-24"
     verification_source: >-
-      manual: 2019 announcement page live; AWS "affirming our commitment" blog
-      post confirms Cloud Credits for Open Source still accepting applications.
+      manual: read 2026-12-24. 2019 announcement page gives
+      awsopen@amazon.com as the address. Confirmed elsewhere: the one-year
+      credit term and the account rules come from the AWS "affirming our
+      commitment" blog post.

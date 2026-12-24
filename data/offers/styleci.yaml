@@ -7,13 +7,16 @@ offers:
     verify_anchor:
       - "What about Open Source"
     what_you_get: >-
-      Free plan for public projects ("public PHP projects will always be free
-      with StyleCI"): unlimited public repositories, unlimited analyses, and
-      full fixing automation for PHP, JS, CSS, Vue.js, and Python code style.
+      Free plan with unlimited public repositories, unlimited analyses and
+      full fixing automation. StyleCI promises that "public PHP projects
+      will always be free"; it makes no such promise for the other
+      languages it checks (JS, CSS, Vue.js, Python).
     eligibility:
       public_repo_required: true
       applies_to: project
     how_to_apply: Sign up via "Get started" and connect a GitHub, GitLab, or Bitbucket account; no separate application.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: homepage live (2026 copyright), states public PHP projects will always be free"
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Homepage read; the always-free promise
+      names PHP projects only.

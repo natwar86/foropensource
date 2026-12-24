@@ -23,8 +23,9 @@ offers:
         Definition, and have a dedicated website and an active community.
         Requires adding the CppDepend logo with a link on the project page.
     how_to_apply: >-
-      Add the CppDepend logo/link to the project page, then email
-      support@cppdepend.com with your name and project URL.
+      Add the CppDepend logo/link to the project page, then fill in the form on the offer page with your project link and GitHub username. CppDepend checks your commits and emails the license, usually within two working days.
     status: active
-    last_verified: "2026-12-21"
-    verification_source: "manual: cppdepend.com/cppdepend-for-oss live 2026-12-12 (the verifier's 404 did not reproduce). Page no longer states a 1-year term; non-commercial requirement added."
+    last_verified: "2026-12-24"
+    verification_source: >-
+      manual: read 2026-12-24. Page now takes applications through a form.
+      The GitHub username is used to check commits.

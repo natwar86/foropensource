@@ -19,8 +19,7 @@ offers:
       applies_to: project
       notes: >-
         Valid open source license (MIT, Apache 2.0, GPL, etc.), publicly
-        accessible on GitHub/GitLab, recent updates, and clear
-        documentation (README) required.
+        accessible on GitHub/GitLab, recent updates, and clear documentation (README) required. The page also lists "projects created in or receiving significant contributions from India" under projects it supports, so ask first if yours is not.
     how_to_apply: >-
       Fill out the application form on the open-source page with project
       details and repository URL; questions to support@testmuai.com.

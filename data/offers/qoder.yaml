@@ -13,7 +13,7 @@ offers:
   eligibility:
     active_development_required: true
     applies_to: contributors
-    notes: 'Needs a GitHub account at least 2 years old with public activity in the last 90
+    notes: 'Needs a Qoder account in a supported region and a GitHub account at least 2 years old with public activity in the last 90
       days, plus one of: 1,000+ stars on repos you maintain, 100+ dependent repos, 50K+ monthly
       downloads, 20+ merged external PRs a year, 10+ outside contributors a year, or core
       membership of a foundation or language project. Active maintainers below these numbers

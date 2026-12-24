@@ -12,7 +12,7 @@ offers:
   eligibility:
     applies_to: project
     notes: Favors work that helps the reverse engineering community. Also open to events,
-      competitions and individual researchers. Approval is at the vendor's discretion.
+      competitions and individual researchers. CTF competitions need an established CTFtime record. Approval is at the vendor's discretion.
   how_to_apply: Submit the sponsorship request form with as much detail as possible.
   status: active
   last_verified: "2026-12-24"

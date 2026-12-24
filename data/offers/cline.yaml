@@ -12,8 +12,7 @@ offers:
     is set for each project and team.
   eligibility:
     applies_to: project
-    notes: Announced in January 2026. The form asks for the project link, stars, license and
-      estimated monthly API costs. No closing date is stated.
+    notes: Announced in January 2026. The form asks for the project link, stars, license, estimated monthly API costs, what you build and why it matters. No closing date is stated.
   how_to_apply: Fill in the form at cline.bot/oss-grant. It was open on 2026-12-24.
   status: active
   last_verified: "2026-12-24"
