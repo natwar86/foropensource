@@ -18,7 +18,7 @@ offers:
         No rules are stated for the free hosting. The 50% SaaS discount needs a self-hosted option with up-to-date public Docker images, a "Hosted on Nodion" link and a "Deploy to Nodion" button.
     how_to_apply: Email partners@nodion.com.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: nodion.com/en/partners re-read 2026-12-24; offer read from the vendor's
       page. Found via README sponsor mining run-2026-09-07-20k (PR #28).

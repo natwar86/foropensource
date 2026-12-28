@@ -18,6 +18,6 @@ offers:
       can be revoked if you stop qualifying.
   how_to_apply: Create the license key with the form on the offer page.
   status: active
-  last_verified: "2026-12-24"
+  last_verified: "2026-12-28"
   verification_source: 'manual: runs-on.com/billing/free/ live 2026-12-24; offer read from
     the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

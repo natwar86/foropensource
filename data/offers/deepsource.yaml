@@ -17,7 +17,7 @@ offers:
         described beyond repositories being public open source.
     how_to_apply: Sign up on deepsource.com and connect public repositories; no separate application.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Pricing table for the Open Source plan; it
       does not include secrets detection.

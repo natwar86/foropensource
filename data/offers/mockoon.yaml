@@ -23,7 +23,7 @@ offers:
       Fill in the form on the offer page (name, email, project link and a
       message); Mockoon reviews the request and replies by email.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Page now offers Mockoon Pro accounts (was
       Mockoon Cloud); eligibility unchanged.

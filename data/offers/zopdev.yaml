@@ -18,6 +18,6 @@ offers:
   how_to_apply: Fill in the form on the offer page with your GitHub username, repository link
     and planned use. Zopdev says it replies within 7 days.
   status: active
-  last_verified: "2026-12-24"
+  last_verified: "2026-12-28"
   verification_source: 'manual: zop.dev/zopcloud/oss live 2026-12-24; offer read from the
     vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

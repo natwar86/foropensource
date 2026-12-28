@@ -20,7 +20,7 @@ offers:
       Run "npx pullfrog init" to start. For the paid-for model, apply
       through the link on the page.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Page states free on every public repository
       and names the models covered (was Kimi K2).

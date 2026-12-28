@@ -20,7 +20,7 @@ offers:
       No application; construct URLs like
       https://cdn.statically.io/gh/:user/:repo@:tag/:file (npm packages and Gists use their own URL patterns, listed on the page).
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Homepage states a free CDN for Git
       repositories, npm and open source projects.

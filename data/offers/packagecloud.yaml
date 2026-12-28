@@ -17,7 +17,7 @@ offers:
       notes: Must have an open source project; detailed criteria not published, granted on request. The program is described in a 2021 blog post, and www.packagecloud.io now says it has become Buildkite Package Registries, so ask support before you rely on it.
     how_to_apply: Sign up for the free 14-day trial at packagecloud.io, then contact packagecloud support to request the Free for Open Source program.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. The 2021 blog post still describes the
       program. Confirmed elsewhere: the banner on www.packagecloud.io says

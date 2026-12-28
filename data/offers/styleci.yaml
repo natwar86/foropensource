@@ -16,7 +16,7 @@ offers:
       applies_to: project
     how_to_apply: Sign up via "Get started" and connect a GitHub, GitLab, or Bitbucket account; no separate application.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Homepage read; the always-free promise
       names PHP projects only.

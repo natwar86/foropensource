@@ -24,7 +24,7 @@ offers:
       page. A repository owner or admin who can install apps must complete
       it.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Program page FAQ states the 50-star
       minimum, any OSI license, and all features included.

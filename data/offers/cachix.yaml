@@ -16,7 +16,7 @@ offers:
         document a verification process or further criteria.
     how_to_apply: Sign up on cachix.org; the free open source tier is provisioned on signup for OSS use.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Pricing page states 5 GB of storage for
       open source projects and 20 Deploy agents.

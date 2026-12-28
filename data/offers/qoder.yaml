@@ -23,6 +23,6 @@ offers:
   renewal: One-time pass. Existing personal subscribers get a credit pack valid for 3 months
     instead.
   status: active
-  last_verified: "2026-12-24"
+  last_verified: "2026-12-28"
   verification_source: 'manual: qoder.com/open-source-activity live 2026-12-24; offer read
     from the vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

@@ -15,6 +15,6 @@ offers:
     notes: The page states no license, size or activity rule.
   how_to_apply: Use 'Apply' on the offer page and say what you want to fix in your CI.
   status: active
-  last_verified: "2026-12-24"
+  last_verified: "2026-12-28"
   verification_source: 'manual: namespace.so/opensource live 2026-12-24; offer read from the
     vendor''s page. Found via README sponsor mining run-2026-12-24-50k.'

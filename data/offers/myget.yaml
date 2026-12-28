@@ -26,7 +26,7 @@ offers:
     renewal: >-
       Valid for 1 year; must be renewed.
     status: active
-    last_verified: "2026-12-24"
+    last_verified: "2026-12-28"
     verification_source: >-
       manual: read 2026-12-24. Page states 1 GB storage, Build and Symbols
       services, and a 1-year subscription that must be renewed.
