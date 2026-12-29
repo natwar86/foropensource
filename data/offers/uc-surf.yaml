@@ -1,0 +1,38 @@
+company: uc.surf
+website: https://uc.surf/
+categories: [security]
+offers:
+  - product: Free open-source security reviews
+    offer_url: https://uc.surf/open-source/
+    verify_anchor:
+      - "We review public open-source code at no cost"
+      - "no donation required and no commercial pitch attached"
+    what_you_get: >-
+      Free ($0), best-effort security reviews of public open-source
+      repositories, shared libraries, parsers, and MCP servers. Candidate
+      bugs are validated in isolated local builds, valid findings go
+      privately to the maintainers first as coordinated disclosures, and
+      minimal fix pull requests are included where practical. No donation
+      is required and no sales pitch is attached.
+    eligibility:
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        For public open-source software under an OSI-approved or public open
+        license. Reviews are handled on a best-effort basis. Work stays on
+        public source code and isolated offline local builds, with no
+        unauthorized live testing. Private or closed-source code reviewed
+        under NDA is a separate paid service (https://uc.surf/audit/).
+        Disclosure and opt-out policy: https://uc.surf/maintainers/.
+        Verification: https://uc.surf/verify/.
+    how_to_apply: >-
+      Send the repository link and any focus areas through the request form
+      at https://uc.surf/check/ or by email to info@uc.surf.
+    status: active
+    last_verified: "2026-12-29"
+    verification_source: >-
+      manual: https://uc.surf/open-source/ live on 2026-12-29 and states that
+      public open-source code is reviewed at no cost on a best-effort basis,
+      with no donation required and no commercial pitch attached. Cross-checked
+      with https://uc.surf/check/, https://uc.surf/maintainers/ and
+      https://uc.surf/audit/.
