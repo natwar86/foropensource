@@ -1,0 +1,28 @@
+company: Fencer
+website: https://www.fencer.dev
+categories: [security]
+offers:
+  - product: Fencer for Open Source
+    offer_url: https://www.fencer.dev/blog/introducing-fencer-for-open-source
+    verify_anchor:
+      - "Fencer for Open Source is a free plan"
+      - "It doesn't expire"
+    what_you_get: >-
+      A free plan with no expiry: static analysis (SAST), secret scanning,
+      dependency scanning (SCA), image scanning for public container
+      registries, and configuration scanning of connected GitHub org and
+      repository settings. Pull request scans and daily scheduled scans run
+      by default.
+    eligibility:
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        Enforced in the product: if a repository goes private, SAST, SCA and
+        secret scanning stop until it is public again; historical findings
+        stay. Projects with many committers stay on the plan.
+    how_to_apply: >-
+      Self-serve: sign up on the Fencer site and connect the public
+      repository. No credit card.
+    status: active
+    last_verified: "2027-01-01"
+    verification_source: "manual: announcement page live on 2027-01-01 (read through OpenSEO), states a free plan with no credit card that doesn't expire, for public repositories"

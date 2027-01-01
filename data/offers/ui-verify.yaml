@@ -1,0 +1,28 @@
+company: UI Verify
+website: https://uiverify.ai
+categories: [testing, ci-cd]
+offers:
+  - product: UI Verify open-source tier
+    offer_url: https://uiverify.ai/docs/free-for-open-source
+    verify_anchor:
+      - "50,000 snapshots a month"
+      - "no application and no approval"
+    what_you_get: >-
+      50,000 visual-testing snapshots a month (five times the standard free
+      tier), the AI judge on pull requests, GitHub pull request checks and
+      comments, the MCP for coding agents, and unlimited projects and members.
+      No card and no invoice: over the allowance, builds pause rather than bill.
+    eligibility:
+      public_repo_required: true
+      applies_to: project
+      notes: >-
+        Self-declared: the open-source option is chosen when creating the
+        workspace and there is no verification step. The first project created
+        with the option is public, so anyone with a build link can view its
+        visual checks read-only.
+    how_to_apply: >-
+      Sign up and select "This is an open-source project" when creating the
+      workspace. No application or approval.
+    status: active
+    last_verified: "2027-01-01"
+    verification_source: "manual: offer page live on 2027-01-01 (read through OpenSEO), states 50,000 snapshots a month, self-serve with no approval and no credit card"
